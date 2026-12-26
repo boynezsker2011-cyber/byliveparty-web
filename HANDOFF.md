@@ -1,10 +1,10 @@
 # HANDOFF: byliveparty.com
 
-อัปเดตล่าสุด: 2026-12-26 โดย Claude
+อัปเดตล่าสุด: 2026-12-26 โดย GPT
 
 ## กำลังทำอยู่ (กันแก้งานซ้อนกัน)
 
-**GPT** 2026-12-26 — เปลี่ยนลิงก์ Discord หน้า BIO
+**ว่าง** ไม่มีใครกำลังแก้
 
 ก่อนเริ่ม ให้เปลี่ยนบรรทัดบนเป็น `Claude` หรือ `GPT` + วันที่ + งานที่ทำ แล้ว commit ขึ้น `main` เมื่อเสร็จให้เปลี่ยนกลับเป็น **ว่าง** ถ้ามีชื่ออีกฝ่ายอยู่ อย่าเริ่มแก้ ให้ถามเจ้าของเว็บก่อน
 
@@ -38,6 +38,9 @@
 - [ ] ทดสอบ `/games/grounded-2/` และ `/en/games/grounded-2/` ใน Search Console (โควตาตรวจของวันที่ 26 หมด)
 
 ## สิ่งที่แก้ล่าสุด
+
+### 2026-12-26 GPT
+- Update Discord invite on BIO only: https://discord.gg/UpScQevANc. Check: node tools/check.cjs --online ALL OK. Pending Owner approval to publish.
 
 ### 2026-12-26 Claude
 - หน้าของขวัญมีปุ่มขนาดรูป ใหญ่ กลาง เล็ก (`.gift-size`) จำค่าไว้ในเบราว์เซอร์ของผู้ใช้ (`gift-size` ใน localStorage) ค่าเริ่มต้นคือใหญ่
