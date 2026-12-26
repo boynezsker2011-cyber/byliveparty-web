@@ -1,0 +1,7 @@
+# Separate BIO site and the old ChatGPT Sites project file: kept locally, not published here
+bio-project/
+.openai/
+SOURCE-INVENTORY.txt
+node_modules/
+*.log
+.env*

@@ -1,0 +1,38 @@
+.promo-carousel{position:relative;width:min(calc(100% - 2rem),66rem);margin:clamp(1.5rem,4vw,3rem) auto;padding:clamp(.65rem,1.5vw,1rem);border:1px solid #875798;border-radius:1.35rem;background:linear-gradient(145deg,#251631,#17121f 65%);box-shadow:0 18px 60px #08050da0,0 0 35px #c33ac52c;scroll-margin-top:6rem;color:#fff0ff}
+.promo-anchor{position:absolute;inset-block-start:0;scroll-margin-top:6rem}
+.promo-carousel__top,.promo-carousel__bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.25rem .25rem .65rem}
+.promo-carousel__top h2{font-size:clamp(.95rem,2vw,1.1rem);margin:0;color:#ffd6f5}
+.promo-carousel__top span{font-variant-numeric:tabular-nums;font-size:.85rem;letter-spacing:.09em;color:#edc6f2}
+.promo-carousel__stage{display:grid;isolation:isolate;overflow:hidden;border-radius:clamp(.7rem,2vw,1.1rem);border:1px solid #aa71b9;background:#1b1021;aspect-ratio:1672/941}
+.promo-slide{grid-area:1/1;min-width:0;opacity:0;transition:opacity .5s ease;pointer-events:none;margin:0}
+.promo-slide.is-current{opacity:1;z-index:1;pointer-events:auto}
+.promo-slide picture,.promo-slide img{display:block;width:100%;height:100%}
+.promo-slide img{object-fit:contain}
+.promo-carousel__bar{padding:.75rem 0 0;flex-wrap:wrap}
+.promo-carousel__pick,.promo-carousel__nav{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.promo-carousel button{font:inherit;font-size:.88rem;color:#f7e9fb;border:1px solid #795580;background:#2d1c38;border-radius:999px;min-height:44px;padding:.45rem .8rem;cursor:pointer}
+.promo-carousel button:hover,.promo-carousel button:focus-visible,.promo-carousel button[aria-pressed="true"]{border-color:#f8a2e6;background:#60345d}
+.promo-carousel button:focus-visible{outline:2px solid #ffe8fa;outline-offset:2px}
+.promo-carousel__nav button{min-width:44px;font-size:1.15rem;padding:.2rem .4rem}
+.promo-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:599px){.promo-carousel{max-width:25rem}.promo-carousel__stage{aspect-ratio:941/1672}}
+@media(prefers-reduced-motion:reduce){.promo-slide{transition:none}}
+
+/* Portrait campaign: keep the artwork intact on every viewport. */
+.promo-carousel__stage{aspect-ratio:auto;background:radial-gradient(ellipse at 27% 70%,#5d1a55 0%,#2d162f 43%,#17111f 84%)}
+.promo-slide{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3rem);padding:clamp(1rem,3vw,2rem)}
+.promo-slide__art{width:min(100%,21rem);aspect-ratio:9/16;justify-self:center;display:grid;place-items:center}
+.promo-slide__art img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:.85rem;box-shadow:0 1rem 2.5rem #0c0514aa;border:1px solid #f8a4e94d}
+.promo-slide__copy{padding-inline-end:clamp(.25rem,2vw,2rem)}
+.promo-slide__copy span{display:block;color:#f7a5e3;font-size:.9rem;font-weight:700;margin-bottom:.65rem}
+.promo-slide__copy h3{margin:0 0 .7rem;color:#fff5fd;font-size:clamp(1.55rem,3.8vw,3.35rem);line-height:1.14;letter-spacing:-.015em}
+.promo-slide__copy p{margin:0;color:#ead7ea;font-size:clamp(1rem,1.6vw,1.15rem);line-height:1.65;max-width:30ch}
+@media(max-width:599px){
+  .promo-slide{grid-template-columns:minmax(0,1fr);align-content:start;gap:.8rem;padding:.7rem}
+  .promo-slide__art{width:min(100%,17rem)}
+  .promo-slide__copy{padding:.25rem .2rem .45rem}
+  .promo-slide__copy span{margin-bottom:.35rem}
+  .promo-slide__copy h3{margin-bottom:.4rem}
+  .promo-carousel__bar{justify-content:center}
+  .promo-carousel__nav{margin-inline:auto}
+}

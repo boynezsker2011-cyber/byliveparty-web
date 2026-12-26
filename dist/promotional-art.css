@@ -1,0 +1,5 @@
+.promo-art .heading { margin-block-end: 1.15rem; }
+.promo-art .heading p { max-inline-size: 66ch; }
+.promo-art__picture { display:block; max-inline-size:70rem; margin-inline:auto; overflow:hidden; border-radius:clamp(.7rem,2vw,1.35rem); border:1px solid rgba(245,106,212,.38); background:#1e0b28; box-shadow:0 18px 48px rgba(6,0,17,.38); }
+.promo-art__picture img { display:block; inline-size:100%; block-size:auto; }
+@media (max-width:599px) { .promo-art__picture { max-inline-size:26rem; } }

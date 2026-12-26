@@ -1,0 +1,241 @@
+'use strict';
+
+const thaiGameEvents = {
+  grounded: [
+    ['เสกแมงมุมใยกลม', 'เรียกแมงมุมมาป่วน', 'เสกสัตว์'],
+    ['เสกแมงมุมตัวเล็ก', 'เพิ่มแมงมุมตัวเล็กในเกม', 'เสกสัตว์'],
+    ['เสกมดงานแดง', 'เรียกมดงานแดงเข้ามา', 'เสกสัตว์'],
+    ['เสกเต่าทอง', 'เรียกเต่าทองในพื้นที่เล่น', 'เสกสัตว์'],
+    ['สุ่มแมงมุม', 'สุ่มชนิดแมงมุมที่รองรับ', 'สุ่ม'],
+    ['สุ่มอาหาร', 'สุ่มไอเทมอาหารให้ผู้เล่น', 'สุ่ม'],
+    ['เติมเลือดเต็ม', 'ช่วยฟื้นพลังชีวิต', 'ช่วยผู้เล่น'],
+    ['ซ่อมอาวุธ', 'ซ่อมอาวุธรวมถึงที่ถืออยู่', 'ช่วยผู้เล่น'],
+    ['เพิ่มแต้มวิทยาศาสตร์', 'เพิ่มแต้มให้ผู้เล่นใช้ในเกม', 'ช่วยผู้เล่น']
+  ],
+  hsh: [
+    ['เสกผีชาวบ้าน', 'เรียกผีชาวบ้านมาป่วน', 'ส่งผี'],
+    ['เสกราตรี A', 'เรียกราตรีแบบ A', 'ส่งผี'],
+    ['เสกราตรี B', 'เรียกราตรีแบบ B', 'ส่งผี'],
+    ['เสกเพชฌฆาต', 'เรียกผีเพชฌฆาต', 'ส่งผี'],
+    ['เสกผีนักรบ', 'เรียกผีนักรบมาป่วน', 'ส่งผี'],
+    ['เสกกระสือ', 'ส่งกระสือมากดดันผู้เล่น', 'ส่งผี'],
+    ['ส่งเณรปราบผี', 'ปราบผีชนิดที่เปิดไว้ใน Monk Thunder', 'ช่วยผู้เล่น'],
+    ['เพิ่มสมุนไพร', 'เพิ่มไอเทมสมุนไพร', 'ช่วยผู้เล่น'],
+    ['เพิ่มตะปู', 'เพิ่มไอเทมตะปูในเกม', 'ช่วยผู้เล่น']
+  ],
+  hands: [
+    ['เพิ่มจำนวนรอบ', 'เพิ่มรอบหมุนเครื่องชกมวย', 'BOX'],
+    ['ลดจำนวนรอบ', 'ลดรอบหมุนเครื่องชกมวย', 'BOX'],
+    ['เติมการ์ดสุ่ม', 'เพิ่มการ์ดแบบสุ่ม', 'การ์ด'],
+    ['เติมการ์ดเลือกเอง', 'เพิ่มการ์ดตามชนิดที่ตั้งไว้', 'การ์ด'],
+    ['สุ่มลบการ์ด', 'สุ่มนำการ์ดออกตามจำนวน', 'การ์ด'],
+    ['สุ่มเปลี่ยนการ์ด', 'สลับการ์ดของผู้เล่นแบบสุ่ม', 'การ์ด'],
+    ['เพิ่มปุ่มอันตราย', 'เพิ่มปุ่มเสี่ยงในโหมดขากรรไกร', 'JAWS'],
+    ['ลดปุ่มอันตราย', 'ลดปุ่มเสี่ยงในโหมดขากรรไกร', 'JAWS'],
+    ['รักษาตัวเอง', 'ลดจำนวนแผลในโหมดชกมวย', 'BOX']
+  ],
+  re4: [
+    ["สุ่มศัตรู", "สุ่มเรียกศัตรูจากรายการในเกม", "ศัตรู"],
+    ["สุ่มบอส", "สุ่มบอสจากรายการที่รองรับ", "บอส"],
+    ["El Gigante", "เรียก El Gigante มาป่วนผู้เล่น", "บอส"],
+    ["Verdugo", "เรียก Verdugo เข้ามาในเกม", "บอส"],
+    ["Osmund Saddler ร่างกลายพันธุ์", "เรียกบอสในร่างกลายพันธุ์", "บอส"],
+    ["สุ่มของแกล้ง", "สุ่มเหตุการณ์แกล้งจากรายการที่รองรับ", "แกล้ง"],
+    ["Luis มาช่วยยิง", "ให้ Luis มาช่วยต่อสู้", "ตัวช่วย"],
+    ["Ashley เดินตาม", "ให้ Ashley เดินตามตัวละคร", "ตัวช่วย"],
+    ["ฟื้นฟู HP", "เติมพลังชีวิตลีออน", "ช่วย"],
+    ["สเปรย์ปฐมพยาบาล 1 กระป๋อง", "เพิ่มสเปรย์ปฐมพยาบาลหนึ่งกระป๋อง", "ไอเทม"],
+    ["กระสุนปืนพก 20 นัด", "เพิ่มกระสุนปืนพก 20 นัด", "ไอเทม"],
+    ["สุ่มของช่วย", "สุ่มของช่วยจากรายการที่รองรับ", "ช่วย"]
+  ],
+  pc: [
+    ['เรียกลูกค้า', 'ให้ลูกค้าเข้ามาที่ร้าน', 'หน้าร้าน'],
+    ['โจรขโมยสินค้า', 'เรียกโจรมาป่วนร้าน', 'ป่วนร้าน'],
+    ['เพิ่มเงิน', 'เพิ่มเงินในเกมให้ผู้เล่น', 'ช่วยร้าน'],
+    ['ลดเงิน', 'ลดเงินในเกมของผู้เล่น', 'ป่วนร้าน'],
+    ['เพิ่มเลเวลร้าน', 'เพิ่มเลเวลร้าน 1 ขั้น', 'ช่วยร้าน'],
+    ['ลดเลเวลร้าน', 'ลดเลเวลร้าน 1 ขั้น', 'ป่วนร้าน'],
+    ['ให้ลูกค้าเดินออก', 'ให้ลูกค้าที่เกิดจาก TikTok เดินออก', 'หน้าร้าน'],
+    ['เปิดคิดเงินอัตโนมัติ', 'ให้ร้านคิดเงินอัตโนมัติ', 'ช่วยร้าน'],
+    ['ปิดคิดเงินอัตโนมัติ', 'กลับมาคิดเงินด้วยตัวเอง', 'ป่วนร้าน']
+  ]
+};
+const englishGameEvents = {
+  grounded: [
+    ['Spawn an orb weaver', 'Send an orb weaver to disrupt the run.', 'Creature'],
+    ['Spawn a spiderling', 'Add a small spider to the game.', 'Creature'],
+    ['Spawn a red worker ant', 'Send in a red worker ant.', 'Creature'],
+    ['Spawn a ladybug', 'Bring a ladybug into the area.', 'Creature'],
+    ['Random spider', 'Spawn one of the supported spider types.', 'Random'],
+    ['Random food', 'Give the player a random food item.', 'Random'],
+    ['Restore health', 'Refill the player’s health.', 'Help'],
+    ['Repair weapons', 'Repair weapons, including the one in hand.', 'Help'],
+    ['Add Raw Science', 'Give the player extra Raw Science.', 'Help']
+  ],
+  hsh: [
+    ['Spawn a villager ghost', 'Send a villager ghost into the game.', 'Haunt'],
+    ['Spawn Ratri A', 'Summon the first Ratri variant.', 'Haunt'],
+    ['Spawn Ratri B', 'Summon the second Ratri variant.', 'Haunt'],
+    ['Spawn an executioner', 'Send in the executioner ghost.', 'Haunt'],
+    ['Spawn a warrior ghost', 'Bring in a warrior ghost.', 'Haunt'],
+    ['Spawn a Krasue', 'Send the floating Thai ghost after the player.', 'Haunt'],
+    ['Summon a novice monk', 'Defeat one of the ghost types enabled in Monk Thunder.', 'Help'],
+    ['Add herbs', 'Give the player a healing item.', 'Help'],
+    ['Add nails', 'Give the player more nails.', 'Help']
+  ],
+  hands: [
+    ['Add cranks', 'Increase the boxing machine’s crank count.', 'BOX'],
+    ['Remove cranks', 'Reduce the boxing machine’s crank count.', 'BOX'],
+    ['Add random cards', 'Add randomly selected cards.', 'Cards'],
+    ['Add selected cards', 'Add the card type you choose.', 'Cards'],
+    ['Remove random cards', 'Remove a set number of cards at random.', 'Cards'],
+    ['Shuffle cards', 'Randomly change the player’s cards.', 'Cards'],
+    ['Add dangerous buttons', 'Make more buttons dangerous in JAWS mode.', 'JAWS'],
+    ['Remove dangerous buttons', 'Reduce the number of dangerous buttons in JAWS mode.', 'JAWS'],
+    ['Heal yourself', 'Reduce the player’s injuries in BOX mode.', 'BOX']
+  ],
+  re4: [
+    ["Random enemy", "Summon a random enemy from the available list.", "Enemy"],
+    ["Random boss", "Choose a random supported boss.", "Boss"],
+    ["El Gigante", "Summon El Gigante to challenge the player.", "Boss"],
+    ["Verdugo", "Bring Verdugo into the game.", "Boss"],
+    ["Mutated Osmund Saddler", "Summon the mutated form of Osmund Saddler.", "Boss"],
+    ["Random prank", "Choose a random supported disruptive effect.", "Prank"],
+    ["Luis joins the fight", "Bring Luis in to help fight.", "Companion"],
+    ["Ashley follows", "Have Ashley follow the player.", "Companion"],
+    ["Restore health (HP)", "Restore Leon’s health.", "Help"],
+    ["First aid spray ×1", "Give the player one first aid spray.", "Item"],
+    ["Handgun ammo ×20", "Give the player 20 handgun rounds.", "Item"],
+    ["Random support", "Choose a random supported helpful event.", "Help"]
+  ],
+  pc: [
+    ['Call in a customer', 'Send a customer to the shop.', 'Customers'],
+    ['Spawn a shoplifter', 'Send a thief to disrupt the shop.', 'Disrupt'],
+    ['Add cash', 'Give the player more in-game cash.', 'Help'],
+    ['Remove cash', 'Take away some in-game cash.', 'Disrupt'],
+    ['Level up the shop', 'Raise the shop level by one.', 'Help'],
+    ['Lower the shop level', 'Reduce the shop level by one.', 'Disrupt'],
+    ['Send customers away', 'Make customers from TikTok LIVE leave.', 'Customers'],
+    ['Enable auto checkout', 'Switch on automatic checkout.', 'Help'],
+    ['Disable auto checkout', 'Make the player handle checkout manually.', 'Disrupt']
+  ]
+};
+const english = document.documentElement.lang === 'en';
+const gameEvents = english ? englishGameEvents : thaiGameEvents;
+const eventDialog = document.getElementById('event-dialog');
+const eventTitle = document.getElementById('event-title');
+const eventImage = document.getElementById('event-image');
+const eventList = document.getElementById('event-list');
+const eventCount = document.getElementById('event-count');
+let eventOpener;
+function openEvents(button, opener = button) {
+    eventOpener = opener;
+    eventTitle.textContent = button.querySelector('h3').textContent;
+    eventImage.src = button.querySelector('img').getAttribute('src');
+    const examples = gameEvents[button.dataset.game];
+    eventCount.textContent = english ? examples.length + ' example events' : 'ตัวอย่าง ' + examples.length + ' เหตุการณ์';
+    eventList.replaceChildren(...examples.map(([name, summary, category]) => {
+      const li = document.createElement('li');
+      const badge = document.createElement('span');
+      badge.className = 'event-symbol';
+      badge.textContent = category;
+      const title = document.createElement('strong');
+      const note = document.createElement('p');
+      title.textContent = name;
+      note.textContent = summary;
+      li.append(badge, title, note);
+      return li;
+    }));
+    if (!eventDialog.open) eventDialog.showModal();
+    eventDialog.scrollTop = 0;
+}
+const gameButtons = Array.from(document.querySelectorAll('.game-trigger'));
+for (const button of gameButtons) button.addEventListener('click', () => openEvents(button));
+eventDialog.addEventListener('close', () => eventOpener?.focus());
+
+const showcase = document.querySelector('#showcase.showcase');
+if (showcase) {
+  const stage = document.getElementById('showcase-stage');
+  const frames = [...showcase.querySelectorAll('.showcase-slide')];
+  const thumbs = [...showcase.querySelectorAll('.showcase-thumb')];
+  const gameTitle = document.getElementById('showcase-title');
+  const gameGenre = document.getElementById('showcase-genre');
+  const gameCopy = document.getElementById('showcase-copy');
+  const count = document.getElementById('showcase-count');
+  const announcement = document.getElementById('showcase-live');
+  const next = document.getElementById('showcase-next');
+  const previous = document.getElementById('showcase-prev');
+  const pause = document.getElementById('showcase-play');
+  const eventButton = document.getElementById('showcase-events');
+  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0, interval, visible = true, hovering = false, touch = null;
+  let playing = !motionPreference.matches;
+
+  function select(index, announce = false) {
+    current = (index + thumbs.length) % thumbs.length;
+    const { title, genre, copy } = thumbs[current].dataset;
+    frames.forEach((frame, i) => {
+      frame.classList.toggle('is-current', i === current);
+      frame.setAttribute('aria-hidden', String(i !== current));
+    });
+    thumbs.forEach((thumb, i) => thumb.setAttribute('aria-pressed', String(i === current)));
+    gameTitle.textContent = title;
+    gameGenre.textContent = genre;
+    gameCopy.textContent = copy;
+    count.textContent = String(current + 1).padStart(2, '0') + ' / ' + String(thumbs.length).padStart(2, '0');
+    if (announce) announcement.textContent = english ? title + ', slide ' + (current + 1) + ' of ' + thumbs.length : title + ' ภาพที่ ' + (current + 1) + ' จาก ' + thumbs.length;
+  }
+  function restart() {
+    clearInterval(interval);
+    const label = english ? (playing ? 'Pause slideshow' : 'Play slideshow') : (playing ? 'หยุดภาพเลื่อนอัตโนมัติ' : 'เล่นภาพเลื่อนอัตโนมัติ');
+    pause.textContent = playing ? 'Ⅱ' : '▶';
+    pause.setAttribute('aria-label', label);
+    pause.title = label;
+    if (playing) interval = setInterval(() => {
+      if (visible && !document.hidden && !hovering && !touch && !showcase.contains(document.activeElement) && !document.querySelector('dialog[open]')) select(current + 1);
+    }, 6200);
+  }
+  function switchTo(index) { select(index, true); restart(); }
+  thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => switchTo(i)));
+  previous.addEventListener('click', () => switchTo(current - 1));
+  next.addEventListener('click', () => switchTo(current + 1));
+  pause.addEventListener('click', () => { playing = !playing; restart(); });
+  showcase.addEventListener('mouseenter', () => { hovering = true; });
+  showcase.addEventListener('mouseleave', () => { hovering = false; restart(); });
+  showcase.addEventListener('focusout', event => { if (!showcase.contains(event.relatedTarget)) restart(); });
+  showcase.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    switchTo(current + (event.key === 'ArrowLeft' ? -1 : 1));
+  });
+  stage.addEventListener('touchstart', event => { if (event.touches.length === 1) touch = [event.touches[0].clientX, event.touches[0].clientY]; }, {passive:true});
+  stage.addEventListener('touchend', event => {
+    if (!touch) return;
+    const [x, y] = touch;
+    touch = null;
+    const point = event.changedTouches[0];
+    if (!point) return;
+    const dx = point.clientX - x, dy = point.clientY - y;
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)*1.3) switchTo(current + (dx < 0 ? 1 : -1));
+  }, {passive:true});
+  stage.addEventListener('touchcancel', () => {touch = null;}, {passive:true});
+  eventButton.addEventListener('click', () => {
+    const game = gameButtons.find(button => button.dataset.game === thumbs[current].dataset.game);
+    if (game) openEvents(game, eventButton);
+  });
+  motionPreference.addEventListener('change', event => { if (event.matches) { playing = false; restart(); } });
+  if ('IntersectionObserver' in window) {
+    const visibility = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; }, {threshold:.1});
+    visibility.observe(showcase);
+  }
+  restart();
+}
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const item of entries) if (item.isIntersecting) {
+      item.target.classList.add('is-seen');
+      reveal.unobserve(item.target);
+    }
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(section => reveal.observe(section));
+}

@@ -1,0 +1,30 @@
+.promo-video-section{position:relative;margin:clamp(2.3rem,5vw,4rem) auto;scroll-margin-top:7rem}
+.promo-video-anchor{position:absolute;inset-block-start:0;scroll-margin-top:7rem}
+.mini-games-heading{margin-bottom:1.4rem}
+.mini-games-heading p{max-width:64ch}
+.promo-video-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:clamp(1.2rem,4vw,4rem);padding:clamp(1.35rem,4vw,3.4rem);border:1px solid #815483;border-radius:1.5rem;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 77% 44%,#68346b 0%,#40204d 26%,#23142c 57%,#12101b 88%);box-shadow:0 18px 48px #09060f80}
+.promo-video-copy{z-index:2}
+.promo-video-copy h3{font-size:clamp(2.1rem,4.9vw,4.4rem);line-height:1.1;letter-spacing:-.025em;color:#fff1fa;margin:.85rem 0 1rem}
+.promo-video-copy p{max-width:37ch;line-height:1.75;color:#e6d5e9;font-size:clamp(1rem,1.6vw,1.2rem)}
+.arcade-tag{display:inline-flex;align-items:center;gap:.55rem;padding:.42rem .75rem;font-weight:750;font-size:.78rem;letter-spacing:.11em;color:#ffcaef;border:1px solid #bc75b6;background:#49214399;border-radius:999px}
+.arcade-tag-dot{height:8px;width:8px;border-radius:50%;background:#ff9cda;box-shadow:0 0 10px #ff90ee}
+.arcade-features{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.arcade-features>span{display:inline-flex;gap:.55rem;align-items:center;padding:.65rem .9rem;font-weight:650;font-size:.92rem;color:#fae3fa;background:#34213fc4;border:1px solid #8b568a;border-radius:.8rem}
+.arcade-features svg{width:25px;height:25px;flex:none}
+.arcade-phone-stage{isolation:isolate;position:relative;display:grid;place-items:center;min-width:0;padding:1.4rem 2.4rem;perspective:1050px}
+.arcade-orbit{position:absolute;width:min(100%,28rem);aspect-ratio:1;border:1px solid #ca8eeb46;border-radius:50%;box-shadow:0 0 32px #d483f624;transform:rotate(-32deg) scaleY(.75);pointer-events:none;z-index:-1}
+.arcade-orbit-two{width:min(92%,23rem);border-style:dashed;border-color:#bba7ff45;transform:rotate(32deg) scaleY(.78)}
+.promo-video-player{position:relative;margin:0;width:min(100%,18rem);padding:1.1rem .48rem .9rem;border-radius:2rem;background:linear-gradient(130deg,#bcb9ca 0%,#3b3448 11%,#0c0b12 37%,#191423 63%,#b6aaba 100%);border:1px solid #d1b8da;box-shadow:8px 11px 0 #201830,0 28px 48px #09050ebd,0 0 42px #e469ee37;transform:rotate(6deg) rotateY(-9deg);z-index:1}
+.arcade-phone-camera{position:absolute;inset-block-start:.42rem;left:50%;transform:translateX(-50%);height:.26rem;width:2.2rem;background:#080710;border-radius:999px;box-shadow:inset 0 1px 2px #6a637a}
+.arcade-phone-screen{overflow:hidden;border-radius:1.44rem;background:#09070e;box-shadow:0 0 0 1px #151320}
+.arcade-phone-screen video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#09070e;pointer-events:none}
+.arcade-phone-home{position:absolute;bottom:.36rem;left:50%;width:2.65rem;height:3px;transform:translateX(-50%);background:#d3c7de;border-radius:99px;opacity:.65}
+.arcade-float{display:flex;align-items:center;gap:.65rem;position:absolute;z-index:2;padding:.68rem .95rem;border-radius:1rem;border:1px solid #d58bcc99;background:linear-gradient(145deg,#683d82f5,#261a3bf5);box-shadow:0 12px 28px #11081d8c,0 0 24px #e78ae630;color:#ffecff;font-size:.8rem;font-weight:750;white-space:nowrap;pointer-events:none;animation:arcade-float 4s ease-in-out infinite}
+.arcade-float svg{width:2rem;height:2rem}
+.arcade-float-gift{left:1%;top:19%;transform:rotate(-7deg)}
+.arcade-float-game{right:0;bottom:15%;border-color:#a6edff99;background:linear-gradient(145deg,#374568f5,#211c44f5);color:#e6fcff;animation-delay:-2s;transform:rotate(4deg)}
+@keyframes arcade-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@media(max-width:850px){.arcade-phone-stage{padding:1.4rem 1.2rem}.arcade-float{padding:.48rem .6rem;font-size:.72rem;gap:.3rem}.arcade-float svg{width:1.55rem;height:1.55rem}.nav nav{gap:clamp(7px,1.4vw,15px)}}
+@media(max-width:700px){.promo-video-box{grid-template-columns:minmax(0,1fr);text-align:center;gap:.9rem}.promo-video-copy p{margin-inline:auto}.arcade-features{justify-content:center}.arcade-phone-stage{padding:1rem 1.25rem 1.6rem}.promo-video-player{width:min(79%,16rem);transform:rotate(4deg) rotateY(-6deg)}.arcade-float-gift{left:0;top:15%}.arcade-float-game{right:0;bottom:13%}.nav nav{gap:6px!important;font-size:.78rem!important}.nav nav a{white-space:nowrap}.nav-discord img{width:16px!important;height:16px!important}}
+@media(max-width:355px){.arcade-float{padding:.4rem .5rem;font-size:.63rem}.arcade-float svg{width:1.3rem;height:1.3rem}.nav nav{font-size:.69rem!important;gap:4px!important}}
+@media(prefers-reduced-motion:reduce){.arcade-float{animation:none}}
