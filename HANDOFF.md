@@ -34,7 +34,8 @@
 - [x] ใบรับรอง HTTPS, Enforce HTTPS และตรวจทุกหน้า ลิงก์ดาวน์โหลด และ API
 - [ ] รอ name server ของร้านตอบ IP ใหม่ครบทุกครั้ง (แจ้งร้านไว้ใน ticket #2796357)
 - [ ] เก็บเว็บหลักและหน้า BIO ใน ChatGPT Sites ไว้อย่างน้อย 2 วันหลัง name server ตอบ IP ใหม่ครบ
-- [ ] ส่ง sitemap ใน Google Search Console และตรวจ Rich Results (ยังไม่ได้ทำ)
+- [x] ส่ง sitemap ใน Google Search Console อีกครั้ง 2026-12-26 และทดสอบหน้าเกมจริง: ผ่าน 4 จาก 6 หน้า (HSH2 และ RE4 ไทย+อังกฤษ, breadcrumb ถูกต้อง)
+- [ ] ทดสอบ `/games/grounded-2/` และ `/en/games/grounded-2/` ใน Search Console (โควตาตรวจของวันที่ 26 หมด)
 
 ## สิ่งที่แก้ล่าสุด
 
