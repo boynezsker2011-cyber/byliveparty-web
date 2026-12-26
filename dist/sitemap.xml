@@ -84,4 +84,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/gifts/"/>
   </url>
+  <url>
+    <loc>https://byliveparty.com/pricing/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/pricing/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/pricing/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/pricing/"/>
+  </url>
 </urlset>

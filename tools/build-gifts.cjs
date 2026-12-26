@@ -66,7 +66,11 @@ function page(lang) {
 <meta property="og:title" content="${esc(u.h1)}">
 <meta property="og:description" content="${esc(u.desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/media/byliveparty-logo.webp">
+<meta property="og:image" content="${SITE}/media/share-${lang}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${en ? 'You go LIVE. Viewers control the game. BYLiveParty' : 'คุณไลฟ์ คนดูสั่งเกม BYLiveParty'}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
@@ -77,7 +81,7 @@ function page(lang) {
 <script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/theme.css?v=3">
+<link rel="stylesheet" href="/theme.css?v=4">
 </head>
 <body${en ? ' class="en-page"' : ''}>
 <a class="skip" href="#main">${u.skip}</a>
