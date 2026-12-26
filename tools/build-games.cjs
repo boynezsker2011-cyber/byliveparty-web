@@ -7,7 +7,7 @@ const root = path.join(__dirname, '..');
 const dist = path.join(root, 'dist');
 const release = JSON.parse(fs.readFileSync(path.join(root, 'release.json'), 'utf8'));
 const SITE = 'https://byliveparty.com';
-const DISCORD = 'https://discord.gg/rUghyC2ET';
+const DISCORD = 'https://discord.gg/UpScQevANc';
 
 const ui = {
   th: {
