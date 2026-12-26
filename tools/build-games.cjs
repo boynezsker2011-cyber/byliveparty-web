@@ -279,7 +279,7 @@ function page(g, lang) {
   return `<!doctype html>
 <html lang="${lang}">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">${lang === 'en' ? '<script src="/lang.js?v=1"></script>' : ''}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${t.title}</title>
 <meta name="description" content="${esc(t.desc)}">
