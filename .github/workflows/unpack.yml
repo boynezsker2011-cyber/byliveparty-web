@@ -1,4 +1,5 @@
-# Upload site.zip to the repository root and this replaces dist/ and tools/ with its contents.
+# For a computer without Git: upload site.zip (made by tools/sync.ps1) to the repository root.
+# It replaces dist/ and tools/, but only if nobody pushed after the copy was downloaded.
 name: Unpack site.zip
 on:
   workflow_dispatch:
@@ -7,19 +8,28 @@ on:
     paths: [site.zip]
 permissions:
   contents: write
+concurrency:
+  group: unpack
 jobs:
   unpack:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Refuse to overwrite newer work
+        run: |
+          base=$(unzip -p site.zip BASE | tr -d '[:space:]')
+          parent=$(git rev-parse HEAD~1)
+          echo "zip was made from $base, main was at $parent"
+          test "$base" = "$parent" || { echo "::error::main has newer commits. Run tools/sync.ps1 get, redo the edit, upload again."; exit 1; }
       - run: |
-          sha256sum site.zip
           rm -rf dist tools
           unzip -q -o site.zip
-          rm site.zip
+          rm site.zip BASE
           node tools/check.cjs --online
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
