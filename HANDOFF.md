@@ -43,6 +43,7 @@
 - Update Discord invite on BIO only: https://discord.gg/UpScQevANc. Check: node tools/check.cjs --online ALL OK. Published 2026-12-26 (Owner approved).
 
 ### 2026-12-26 Claude
+- SEO: เปลี่ยนชื่อเก่า BAMMY เป็น BYLiveParty ใน `/privacy/` และ `/terms/` พร้อมเพิ่ม description, เพิ่มลิงก์หน้าราคาในเมนูและท้ายหน้าเกม ของขวัญ คู่มือ, ย่อ description หน้าแรก งานค้าง: `www.byliveparty.com` ยังเปิดไม่ได้ ต้องเพิ่ม DNS หลังเซิร์ฟเวอร์ร้านโดเมนตอบใหม่ครบ
 - เปลี่ยนลิงก์ Discord ทุกหน้าเป็น https://discord.gg/UpScQevANc (ไม่หมดอายุ) ลิงก์เดิม rUghyC2ET หมดอายุ 2027-01-06 ห้ามใช้อีก เจ้าของอนุมัติให้เผยแพร่แล้ว
 - เพิ่มหน้าราคา `/pricing/` และ `/en/pricing/` (สร้างจาก `tools/build-pricing.cjs`) กับแถบราคา `.price-strip` ในหน้าแรก ราคาบนเว็บไม่เปลี่ยนตามเซิร์ฟเวอร์ ถ้าเจ้าของเปลี่ยนราคาต้องแก้ `PLANS`, `dist/media/plan-*.webp` และแถบราคาทั้งสองภาษา
 - ภาพแชร์ลิงก์ใหม่ `dist/media/share-th.jpg` และ `share-en.jpg` (1200x630) ใช้ในหน้าแรก ของขวัญ คู่มือ และราคา

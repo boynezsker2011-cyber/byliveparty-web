@@ -85,7 +85,7 @@ function page(lang) {
 </head>
 <body${en ? ' class="en-page"' : ''}>
 <a class="skip" href="#main">${u.skip}</a>
-<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}">${logo(48, '')}</a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/" aria-current="page">${u.gifts}</a><a href="${u.guide}">${u.how}</a><a href="${u.home}#download">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="/gifts/" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="/en/gifts/" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
+<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}">${logo(48, '')}</a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/" aria-current="page">${u.gifts}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="${u.home}#download">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="/gifts/" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="/en/gifts/" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
 <main id="main" class="shell game-page gifts-page">
 <nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${u.gifts}</span></nav>
 <header><h1>${u.h1}</h1><p>${u.lead}</p></header>
@@ -104,7 +104,7 @@ ${data.gifts.map(g => card(g, u, en)).join('\n')}
 <section class="gift-use"><h2>${u.use}</h2><p>${u.useText}</p><p><a href="${u.guide}">${u.useLink}</a></p><a class="btn solid" href="${u.home}#download">${u.dlApp}</a></section>
 <p class="gift-note">${u.note}</p>
 </main>
-<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}">${logo(39, ' loading="lazy"')}</a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}">${logo(39, ' loading="lazy"')}</a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
 </body>
 </html>
 `;
