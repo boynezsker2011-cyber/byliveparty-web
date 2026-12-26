@@ -75,6 +75,9 @@ function page(lang) {
 <script>document.documentElement.classList.add('js')</script>
 <script src="/gifts.js?v=1" defer></script>
 <script type="application/ld+json">${json(crumbs)}</script>
+<link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/sarabun-${en ? 'latin' : 'thai'}-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/theme.css?v=1">
 </head>
 <body${en ? ' class="en-page"' : ''}>
 <a class="skip" href="#main">${u.skip}</a>
