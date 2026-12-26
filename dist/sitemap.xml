@@ -70,4 +70,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/resident-evil-4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/resident-evil-4/"/>
   </url>
+  <url>
+    <loc>https://byliveparty.com/gifts/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/gifts/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/gifts/"/>
+  </url>
 </urlset>

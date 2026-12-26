@@ -1,0 +1,47 @@
+/* Layout for /gifts/ and /en/gifts/. Colours come from cinematic.css. */
+.gifts-page{max-inline-size:80rem}
+.gift-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-block:1.4rem .8rem}
+.gift-tools label{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}
+.gift-search{flex:1 1 260px}
+.gift-tools input,.gift-tools select,.gift-range button,.gift-more{min-height:46px;border:1px solid #7c5a94;border-radius:10px;background:#1a1223;color:var(--fg);font:inherit;font-size:1rem;padding:8px 14px}
+.gift-tools input{width:100%}
+.gift-tools input::placeholder{color:#b3a3c0;opacity:1}
+.gift-range{display:flex;flex-wrap:wrap;gap:8px}
+.gift-range button,.gift-more{cursor:pointer}
+.gift-range button[aria-pressed=true]{background:var(--gold-strong);border-color:var(--gold-strong);color:#241300;font-weight:700}
+.gift-tools :is(input,select,button):focus-visible,.gift-more:focus-visible{outline:2px solid #fff1a4;outline-offset:3px}
+#gift-count{margin-block:.4rem .8rem;font-size:.95rem}
+.gift-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.js .gift-list:not(.ready) li:nth-child(n+61){display:none}
+.game-page .gift{margin:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 10px 10px;border:1px solid var(--gold-edge);border-radius:12px;background:#1a1223;text-align:center;line-height:1.4}
+.gift img{width:96px;height:96px;object-fit:contain;margin-block-end:6px}
+.gift b{color:var(--fg);overflow-wrap:anywhere}
+.gift small{font-size:.82rem;overflow-wrap:anywhere}
+.gift-coins{color:var(--gold);font-size:.9rem;margin-block:auto 0;padding-block-start:4px}
+.gift-more{display:block;margin:1.4rem auto 0;padding-inline:32px}
+.gift-more[hidden]{display:none}
+.gift-use{padding:clamp(1.1rem,3vw,1.8rem);border:1px solid var(--gold-edge);border-radius:12px;background:#1a1223}
+.gift-use .btn{margin-block-start:.8rem}
+.gift-note{font-size:.85rem}
+@media(max-width:600px){.gift-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gift-sort,.gift-sort select{width:100%}}
+.gift-hint{font-size:.9rem;margin-block:0 .8rem}
+html:not(.js) .gift-hint{display:none}
+.game-page .gift{position:relative}
+.gift-pick{position:absolute;inset:0;cursor:pointer;border-radius:12px}
+.gift-pick input{position:absolute;inset-block-start:11px;inset-inline-start:11px;width:20px;height:20px;margin:0;accent-color:var(--gold-strong);cursor:pointer}
+.gift:has(.gift-pick input:checked){border-color:var(--gold-strong);background:#2d1c3a}
+.gift-pick:has(input:focus-visible){outline:2px solid #fff1a4;outline-offset:2px}
+.gift-dl{position:absolute;inset-block-start:6px;inset-inline-end:6px;width:40px;height:40px;display:grid;place-items:center;border:1px solid #b77fd6;border-radius:10px;background:#2a1838;color:#f6e4ff;cursor:pointer}
+.gift-dl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gift-dl:hover{background:#4a2a64}
+.gift-dl[data-state=busy]{opacity:.5}
+.gift-dl[data-state=done]{background:#1d6b43;border-color:#6fd8a0}
+.gift-dl[data-state=fail]{background:#7c1f2f;border-color:#ff9aa8}
+.gift img{margin-block-start:22px}
+.gift-bar{position:sticky;inset-block-end:12px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:1rem auto 0;width:fit-content;max-width:100%;padding:10px 12px 10px 18px;border:1px solid var(--gold-strong);border-radius:14px;background:#24152f;box-shadow:0 10px 30px #000a}
+.gift-bar[hidden]{display:none}
+.gift-bar button{min-height:44px;padding:8px 18px;border:1px solid #7c5a94;border-radius:10px;background:#1a1223;color:var(--fg);font:inherit;cursor:pointer}
+.gift-bar #gift-get{background:var(--gold-strong);border-color:var(--gold-strong);color:#241300;font-weight:700}
+.gift-bar button:disabled{opacity:.55;cursor:default}
+.gift-dl:focus-visible,.gift-bar button:focus-visible{outline:2px solid #fff1a4;outline-offset:3px}
+@media(max-width:600px){.gift-bar{flex-wrap:nowrap;gap:7px;padding:8px 8px 8px 12px;font-size:.9rem}.gift-bar button{padding:8px 12px;white-space:nowrap}}
