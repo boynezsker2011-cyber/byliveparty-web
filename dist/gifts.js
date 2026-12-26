@@ -1,6 +1,6 @@
 // Search, filter, sort and download for /gifts/ and /en/gifts/. The full list is in the page, so it also works without this file.
 (() => {
-  const STEP = 60, $ = id => document.getElementById(id);
+  const $ = id => document.getElementById(id);
   const list = $('gift-list'), q = $('gift-q'), sort = $('gift-sort'), count = $('gift-count'), more = $('gift-more');
   const ranges = [...document.querySelectorAll('.gift-range button')];
   const items = [...list.children].map((el, i) => {
@@ -12,7 +12,13 @@
     high: (a, b) => b.coins - a.coins || a.i - b.i,
     name: (a, b) => a.name.localeCompare(b.name, document.documentElement.lang) || a.i - b.i
   };
-  let shown = STEP, min = 0, max = Infinity;
+  // Card size: l, m or s. The choice is remembered in this browser.
+  const sizes = [...document.querySelectorAll('.gift-size button')];
+  let size = 'l';
+  try { size = localStorage.getItem('gift-size') || 'l'; } catch {}
+  if (!sizes.some(b => b.dataset.size === size)) size = 'l';
+  const step = () => size === 's' ? 120 : 60;
+  let shown = step(), min = 0, max = Infinity;
 
   function draw() {
     const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -21,7 +27,16 @@
     count.textContent = hits.length ? count.dataset.found.replace('{n}', hits.length.toLocaleString('en-US')) : count.dataset.none;
     more.hidden = hits.length <= shown;
   }
-  const restart = () => { shown = STEP; draw(); };
+  const restart = () => { shown = step(); draw(); };
+  function resize() {
+    list.dataset.size = size;
+    for (const b of sizes) b.setAttribute('aria-pressed', b.dataset.size === size);
+  }
+  for (const b of sizes) b.addEventListener('click', () => {
+    size = b.dataset.size;
+    try { localStorage.setItem('gift-size', size); } catch {}
+    shown = Math.max(shown, step()); resize(); draw();
+  });
 
   q.addEventListener('input', restart);
   sort.addEventListener('change', restart);
@@ -30,7 +45,7 @@
     for (const x of ranges) x.setAttribute('aria-pressed', x === b);
     restart();
   });
-  more.addEventListener('click', () => { shown += STEP; draw(); });
+  more.addEventListener('click', () => { shown += step(); draw(); });
 
   // Downloads. One gift is saved as a PNG, several as one ZIP file.
   const bar = $('gift-bar'), picked = $('gift-picked'), get = $('gift-get'), clear = $('gift-clear'), chosen = new Set();
@@ -104,10 +119,10 @@
     busy = true; get.disabled = clear.disabled = true;
     const want = [...chosen], todo = [...want], got = new Map();
     let failed = 0;
-    const step = () => { picked.textContent = fill(bar.dataset.busy, { a: got.size, n: want.length }); };
-    step();
+    const tell = () => { picked.textContent = fill(bar.dataset.busy, { a: got.size, n: want.length }); };
+    tell();
     await Promise.all(Array.from({ length: 6 }, async () => {
-      for (let x; (x = todo.shift());) { try { got.set(x, new Uint8Array(await (await png(x)).arrayBuffer())); step(); } catch { failed++; } }
+      for (let x; (x = todo.shift());) { try { got.set(x, new Uint8Array(await (await png(x)).arrayBuffer())); tell(); } catch { failed++; } }
     }));
     const files = want.filter(x => got.has(x)).map(x => [x.file, got.get(x)]);
     if (files.length === 1) save(new Blob([files[0][1]], { type: 'image/png' }), files[0][0]);
@@ -118,6 +133,6 @@
     if (failed) picked.textContent = fill(bar.dataset.fail, { n: failed });
   });
 
-  draw(); showBar();
+  resize(); draw(); showBar();
   list.classList.add('ready');
 })();

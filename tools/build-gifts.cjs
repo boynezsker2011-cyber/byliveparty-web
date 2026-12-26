@@ -20,7 +20,7 @@ const ui = {
     title: `รูปของขวัญ TikTok LIVE ${total} แบบ พร้อมชื่อและจำนวนเหรียญ | BYLiveParty`,
     desc: `ค้นหาของขวัญ TikTok LIVE ${total} แบบ ดูรูป ชื่อไทย ชื่ออังกฤษ และจำนวนเหรียญ เลือกโหลดรูป PNG ได้ทีละหลายแบบ`,
     h1: 'รูปของขวัญ TikTok LIVE', lead: `ของขวัญ ${total} แบบ พร้อมชื่อและจำนวนเหรียญ ค้นหาได้ทั้งชื่อไทยและอังกฤษ`,
-    search: 'ค้นหาของขวัญ', ph: 'เช่น กุหลาบ หรือ Rose', range: 'จำนวนเหรียญ', all: 'ทั้งหมด', sort: 'เรียงตาม', low: 'เหรียญน้อยไปมาก', high: 'เหรียญมากไปน้อย', name: 'ชื่อ',
+    search: 'ค้นหาของขวัญ', ph: 'เช่น กุหลาบ หรือ Rose', range: 'จำนวนเหรียญ', size: 'ขนาดรูป', sizes: ['ใหญ่', 'กลาง', 'เล็ก'], all: 'ทั้งหมด', sort: 'เรียงตาม', low: 'เหรียญน้อยไปมาก', high: 'เหรียญมากไปน้อย', name: 'ชื่อ',
     coins: 'เหรียญ', found: 'พบ {n} แบบ', none: 'ไม่พบของขวัญที่ค้นหา ลองพิมพ์ชื่อสั้นลงหรือเลือกเหรียญทั้งหมด', more: 'แสดงเพิ่ม', hint: 'กดไอคอนมุมขวาบนเพื่อโหลดรูปทันที หรือแตะของขวัญหลายแบบเพื่อโหลดรวมเป็นไฟล์เดียว', one: 'โหลดรูป', pick: 'เลือก', picked: 'เลือกแล้ว {n} แบบ', get: 'โหลดที่เลือก', clear: 'ล้าง', busy: 'กำลังโหลด {a}/{n}', fail: 'โหลดไม่สำเร็จ {n} แบบ ลองอีกครั้ง',
     use: 'เอาของขวัญไปสั่งเกมได้ด้วย', useText: 'BYLiveParty ให้คุณเลือกว่าของขวัญชิ้นไหนจะทำอะไรในเกม เช่น กุหลาบเรียกผีชาวบ้าน หรือชิ้นใหญ่เรียกบอส', useLink: 'ดูวิธีตั้งของขวัญให้สั่งเกม', dlApp: 'ดาวน์โหลด BYLiveParty',
     note: `รูปและชื่อของขวัญเป็นของ TikTok BYLiveParty ไม่ได้เป็นส่วนหนึ่งของ TikTok ของขวัญและจำนวนเหรียญอาจต่างกันตามประเทศและเปลี่ยนได้ ข้อมูลเมื่อ ${data.date}`,
@@ -31,7 +31,7 @@ const ui = {
     title: `${total} TikTok LIVE Gift Pictures with Names and Coins | BYLiveParty`,
     desc: `Search ${total} TikTok LIVE gifts by name, see how many coins each one costs, and download one or several PNG pictures.`,
     h1: 'TikTok LIVE gift pictures', lead: `${total} gifts, with pictures and coin values. Search by English or Thai name.`,
-    search: 'Search gifts', ph: 'For example: Rose', range: 'Coins', all: 'All', sort: 'Sort by', low: 'Coins, low to high', high: 'Coins, high to low', name: 'Name',
+    search: 'Search gifts', ph: 'For example: Rose', range: 'Coins', size: 'Picture size', sizes: ['Large', 'Medium', 'Small'], all: 'All', sort: 'Sort by', low: 'Coins, low to high', high: 'Coins, high to low', name: 'Name',
     coins: 'coins', found: '{n} gifts found', none: 'No gifts match. Try a shorter name or choose all coin values.', more: 'Show more', hint: 'Use the icon in the top right corner to download one picture, or tap several gifts to download them together.', one: 'Download picture:', pick: 'Select', picked: '{n} selected', get: 'Download selected', clear: 'Clear', busy: 'Downloading {a}/{n}', fail: '{n} could not be downloaded. Try again.',
     use: 'Gifts can control your game too', useText: 'With BYLiveParty you choose what each gift does in your game. A Rose can send a ghost, and a big gift can summon a boss.', useLink: 'See how to set up gift triggers', dlApp: 'Download BYLiveParty',
     note: `Gift pictures and names belong to TikTok. BYLiveParty is not affiliated with TikTok. Gifts and coin values differ by country and can change. List dated ${data.date}.`,
@@ -71,9 +71,9 @@ function page(lang) {
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
 <link rel="stylesheet" href="/game-page.css?v=1">
-<link rel="stylesheet" href="/gifts.css?v=1">
+<link rel="stylesheet" href="/gifts.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/gifts.js?v=1" defer></script>
+<script src="/gifts.js?v=2" defer></script>
 <script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -90,7 +90,7 @@ function page(lang) {
 <div class="gift-range" role="group" aria-label="${u.range}">${range(0, 1e9, u.all, true)}${range(1, 99, '1–99', false)}${range(100, 999, '100–999', false)}${range(1000, 1e9, '1,000+', false)}</div>
 <label class="gift-sort"><span>${u.sort}</span><select id="gift-sort"><option value="low">${u.low}</option><option value="high">${u.high}</option><option value="name">${u.name}</option></select></label>
 </form>
-<p id="gift-count" role="status" data-found="${u.found}" data-none="${u.none}">${u.found.replace('{n}', total)}</p>
+<div class="gift-row"><p id="gift-count" role="status" data-found="${u.found}" data-none="${u.none}">${u.found.replace('{n}', total)}</p><div class="gift-size" role="group" aria-label="${u.size}"><span aria-hidden="true">${u.size}</span>${['l', 'm', 's'].map((k, i) => `<button type="button" data-size="${k}" aria-pressed="${!i}">${u.sizes[i]}</button>`).join('')}</div></div>
 <p class="gift-hint">${u.hint}</p>
 <ul id="gift-list" class="gift-list" data-one="${u.one}" data-pick="${u.pick}">
 ${data.gifts.map(g => card(g, u, en)).join('\n')}
