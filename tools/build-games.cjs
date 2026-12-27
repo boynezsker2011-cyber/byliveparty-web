@@ -1,5 +1,5 @@
 'use strict';
-// Builds the six game pages (3 games x Thai/English) into dist/.
+// Builds the game pages (every game x Thai/English) into dist/.
 // Edit the text here, then run: node tools/build-games.cjs
 const fs = require('fs');
 const path = require('path');
@@ -253,6 +253,144 @@ const games = [
         ['Will gifted items fill up the attaché case?', 'Items of the same kind are added to the stack you already have, so each gift does not take a new slot.']
       ]
     }
+  },
+  {
+    slug: 'hands-over', name: 'HANDS OVER', img: '/media/hands-hero.webp', w: 600, h: 338, og: '/media/hands-wide.webp',
+    th: {
+      title: 'HANDS OVER ให้คนดู TikTok LIVE แจกการ์ดและป่วนโต๊ะ | BYLiveParty',
+      desc: 'ตั้งของขวัญ TikTok LIVE ใน HANDS OVER ให้เพิ่มหรือลบการ์ด เพิ่มปุ่มอันตรายใน JAWS หรือเพิ่มจำนวนคลิกใน BOX พร้อมวิธีตั้งค่าสำหรับเจ้าของห้อง',
+      h1: 'HANDS OVER: ให้คนดู TikTok LIVE ป่วนโต๊ะการ์ด',
+      lead: 'BYLiveParty เชื่อมไลฟ์ TikTok กับ HANDS OVER บน Windows คนดูแจกการ์ดให้คุณได้ ลบการ์ดทิ้งก็ได้ หรือจะทำให้เครื่องบนโต๊ะอันตรายขึ้นกว่าเดิม',
+      imgAlt: 'ภาพจากเกม HANDS OVER',
+      what: [
+        ['ป่วนการ์ด', 'เติมการ์ดแบบสุ่มหรือเลือกชนิดเอง สุ่มลบการ์ด หรือสุ่มเปลี่ยนการ์ดทั้งมือ ใช้ได้ทั้งโหมด JAWS และ BOX'],
+        ['โหมด JAWS (ขากรรไกร)', 'เพิ่มหรือลดจำนวนปุ่มอันตรายบนโต๊ะ'],
+        ['โหมด BOX (เครื่องชกมวย)', 'เพิ่มหรือลดจำนวนคลิกที่เหลือ'],
+        ['ช่วยผู้เล่น', 'รักษาตัวเองในโหมด BOX หรือเติมการ์ดให้มีทางเลือกมากขึ้น']
+      ],
+      gifts: [
+        ['ของขวัญชิ้นเล็ก เช่น กุหลาบ', 'เติมการ์ดสุ่ม 1 ใบ', 'ลุ้นได้บ่อย ไม่ทำให้เกมพัง'],
+        ['ของขวัญระดับกลาง', 'สุ่มเปลี่ยนการ์ดทั้งมือ', 'พลิกแผนกลางรอบ'],
+        ['ของขวัญชิ้นใหญ่', 'เพิ่มปุ่มอันตรายใน JAWS หรือเพิ่มคลิกใน BOX', 'ทำให้ทั้งโต๊ะลุ้นพร้อมกัน'],
+        ['ของขวัญสายช่วย', 'รักษาตัวเองในโหมด BOX', 'คนดูที่อยากให้คุณอยู่ถึงคนสุดท้าย'],
+        ['ไลก์ครบยอดที่ตั้งไว้', 'เติมการ์ดสุ่ม 1 ใบ', 'ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม']
+      ],
+      setup: [
+        'ดาวน์โหลดและติดตั้ง BYLiveParty แล้วสมัครหรือเข้าสู่ระบบในโปรแกรม',
+        'ปิดเกมก่อน จากนั้นเลือก HANDS OVER ใน BYLiveParty แล้วติดตั้งม็อดจากหน้าเกม',
+        'ตั้งของขวัญแยกกันสำหรับโหมด JAWS และ BOX เพราะเหตุการณ์บางอย่างมีเฉพาะโหมดเดียว',
+        'เปิดเกม สร้างห้องส่วนตัวกับเพื่อนที่ตกลงกันแล้ว เข้าโต๊ะ แล้วกดทดสอบทีละรายการ',
+        'เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น'
+      ],
+      req: ['Windows 64 บิต ที่เปิดเกมได้', 'HANDS OVER เวอร์ชัน Steam ที่ติดตั้งในเครื่อง', 'ห้องส่วนตัวที่ผู้เล่นทุกคนยอมให้ใช้ม็อด', 'เครื่องที่ลง BYLiveParty ควรเป็นเจ้าของห้อง เพราะเหตุการณ์หลายอย่างต้องใช้สิทธิ์นี้', 'บัญชี BYLiveParty และบัญชี TikTok ที่เปิดไลฟ์ได้'],
+      faq: [
+        ['ใช้ในห้องสาธารณะได้ไหม?', 'ไม่ควรใช้ครับ ม็อดนี้ทำมาสำหรับห้องส่วนตัวที่ทุกคนรู้และตกลงกันแล้วเท่านั้น'],
+        ['ทำไมต้องเป็นเจ้าของห้อง?', 'การเปลี่ยนการ์ดของเพื่อน ปุ่มอันตราย และจำนวนคลิก ต้องใช้สิทธิ์ของเจ้าของห้อง ถ้าคุณเข้าห้องคนอื่น จะเหลือเฉพาะเหตุการณ์ที่ทำกับการ์ดของตัวเอง'],
+        ['ของขวัญเข้ามาตอนยังไม่เข้าโต๊ะจะเป็นยังไง?', 'เหตุการณ์ต้องมีรอบที่กำลังเล่นอยู่ถึงจะเกิดผล แนะนำให้เข้าโต๊ะและกดทดสอบให้เห็นผลก่อน แล้วค่อยเชิญคนดูส่งของขวัญ']
+      ]
+    },
+    en: {
+      title: 'HANDS OVER TikTok LIVE Gift Mod: Cards and Chaos | BYLiveParty',
+      desc: 'Let TikTok LIVE gifts add or remove cards in HANDS OVER, add dangerous buttons in JAWS or change the clicks left in BOX. Setup guide for room hosts.',
+      h1: 'HANDS OVER: let TikTok LIVE viewers mess with the table',
+      lead: 'BYLiveParty connects your TikTok LIVE to HANDS OVER on Windows. Viewers can deal you extra cards, take some away, or make the machine on the table more dangerous.',
+      imgAlt: 'HANDS OVER screenshot',
+      what: [
+        ['Change the cards', 'Add random cards or a card you choose, remove random cards, or swap your whole hand. Works in both JAWS and BOX.'],
+        ['JAWS mode', 'Add or remove dangerous buttons on the table.'],
+        ['BOX mode', 'Raise or lower the number of clicks left on the boxing machine.'],
+        ['Help the player', 'Heal yourself in BOX, or get more cards so you have more options.']
+      ],
+      gifts: [
+        ['A small gift, such as a Rose', 'You get one random card', 'Frequent surprises that don’t break the round'],
+        ['A mid-sized gift', 'Your whole hand is swapped at random', 'A change of plan in the middle of a round'],
+        ['A big gift', 'More dangerous buttons in JAWS, or more clicks in BOX', 'Tension for everyone at the table'],
+        ['A “helper” gift', 'You are healed in BOX', 'Viewers who want you to be the last one standing'],
+        ['A like goal', 'You get one random card', 'Viewers who don’t send gifts']
+      ],
+      setup: [
+        'Download and install BYLiveParty, then sign up or sign in inside the app.',
+        'Close the game. Select HANDS OVER in BYLiveParty and install the mod from its game page.',
+        'Set up gifts for JAWS and BOX separately, because some events exist in only one mode.',
+        'Start the game, open a private room with friends who have agreed, sit down at the table and test each event.',
+        'Start your TikTok LIVE, connect the room in BYLiveParty and play.'
+      ],
+      req: ['A 64-bit Windows PC that runs the game', 'The Steam version of HANDS OVER, installed on that PC', 'A private room where every player agrees to the mod', 'The PC with BYLiveParty should host the room, because many events need host rights', 'A BYLiveParty account and a TikTok account that can go LIVE'],
+      faq: [
+        ['Can I use it in public rooms?', 'Please don’t. The mod is made for private rooms where every player knows about it and has agreed.'],
+        ['Why do I need to host the room?', 'Changing a friend’s cards, the dangerous buttons or the clicks left needs host rights. In someone else’s room, only events that affect your own cards are available.'],
+        ['What if a gift arrives before I sit down?', 'Events need a round in progress. Sit down at the table and see a test work first, then invite viewers to send gifts.']
+      ]
+    }
+  },
+  {
+    slug: 'pc-store-together', name: 'PC Store Together', img: '/media/pc-hero.webp', w: 600, h: 338, og: '/media/pc-wide.webp',
+    th: {
+      title: 'PC Store Together ให้คนดู TikTok LIVE ส่งลูกค้าเข้าร้าน | BYLiveParty',
+      desc: 'ตั้งของขวัญ TikTok LIVE ใน PC Store Together ให้เรียกลูกค้า เพิ่มหรือลดเงิน ส่งโจรมาขโมยของ หรือเปิดคิดเงินอัตโนมัติ พร้อมวิธีติดตั้งทีละขั้น',
+      h1: 'PC Store Together: ให้คนดู TikTok LIVE เป็นลูกค้าในร้าน',
+      lead: 'BYLiveParty เชื่อมไลฟ์ TikTok กับ PC Store Together บน Windows คนดูส่งของขวัญแล้วมีลูกค้าเดินเข้าร้านคอมของคุณ จะช่วยเพิ่มเงินหรือส่งโจรมาป่วนก็ได้',
+      imgAlt: 'ภาพจากเกม PC Store Together',
+      what: [
+        ['เรียกลูกค้า', 'ลูกค้าทั่วไป ลูกค้าสายเปย์ ลูกค้าที่เอาคอมมาซ่อม สั่งประกอบคอม หรือเอาคอมเก่ามาขาย'],
+        ['ช่วยร้าน', 'เพิ่มเงิน เพิ่มเลเวลร้าน เปิดคิดเงินอัตโนมัติ เติมสินค้าบนชั้น หรือซ่อมคอมลูกค้า'],
+        ['แกล้งเจ้าของร้าน', 'โจรขโมยสินค้า ลดเงิน ลดเลเวลร้าน ปิดคิดเงินอัตโนมัติ หรือทำให้คอมลูกค้าเสีย'],
+        ['ป่วนหน้าร้าน', 'ลูกค้าเต้น ลูกค้าปาของ หรือคนมาประท้วงหน้าร้าน']
+      ],
+      gifts: [
+        ['ของขวัญชิ้นเล็ก เช่น กุหลาบ', 'ลูกค้าเดินเข้าร้าน 1 คน', 'คนดูใหม่เห็นผลทันที'],
+        ['ของขวัญระดับกลาง', 'โจรมาขโมยสินค้า', 'ป่วนตอนร้านกำลังยุ่ง'],
+        ['ของขวัญชิ้นใหญ่', 'ลดเลเวลร้าน 1 เลเวล', 'แกล้งหนัก ให้ทั้งห้องลุ้น'],
+        ['ของขวัญสายช่วย', 'เพิ่มเงินเข้าร้าน', 'คนดูที่อยากให้ร้านโต'],
+        ['ไลก์ครบยอดที่ตั้งไว้', 'เปิดคิดเงินอัตโนมัติ', 'ทั้งห้องช่วยกันได้โดยไม่ต้องส่งของขวัญ']
+      ],
+      setup: [
+        'ดาวน์โหลดและติดตั้ง BYLiveParty แล้วสมัครหรือเข้าสู่ระบบในโปรแกรม',
+        'ปิดเกมก่อน จากนั้นเลือก PC Store Together ใน BYLiveParty แล้วติดตั้งม็อดจากหน้าเกม',
+        'จับคู่ของขวัญ ไลก์ การติดตาม หรือการเข้าห้องกับเหตุการณ์ เริ่มจากการเรียกลูกค้า 1 คน',
+        'โหลดเซฟเข้าไปในร้าน กดทดสอบทีละรายการ แล้วดูผลในเกม',
+        'เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น'
+      ],
+      req: ['Windows 64 บิต ที่เปิดเกมได้', 'PC Store Together เวอร์ชัน Steam ที่ติดตั้งในเครื่อง', 'บัญชี BYLiveParty และสิทธิ์ใช้งานที่จัดการในโปรแกรม', 'บัญชี TikTok ที่เปิดไลฟ์ได้'],
+      faq: [
+        ['เครื่องหมาย * หลังชื่อเหตุการณ์คืออะไร?', 'เป็นเหตุการณ์ที่ยังอยู่ในช่วงทดลอง เช่น โจรขโมยสินค้าหรือลูกค้าเต้น ให้กดทดสอบกับเซฟของคุณก่อนเอาไปใช้ในไลฟ์'],
+        ['เงินและเลเวลที่เปลี่ยน มีผลกับเซฟจริงไหม?', 'มีครับ เหตุการณ์เปลี่ยนร้านที่คุณเล่นอยู่จริง ถ้าไม่อยากเสี่ยงกับเซฟหลัก ให้เปิดเซฟใหม่ไว้สำหรับไลฟ์'],
+        ['เล่น Co-op กับเพื่อนแล้วใช้ได้ไหม?', 'ลองกับเพื่อนก่อนขึ้นไลฟ์ครับ แนะนำให้คนที่ไลฟ์และลง BYLiveParty เป็นคนเปิดร้าน แล้วทดสอบเหตุการณ์ที่จะใช้ให้ครบ']
+      ]
+    },
+    en: {
+      title: 'PC Store Together TikTok LIVE Gift Mod for Streamers | BYLiveParty',
+      desc: 'TikTok LIVE gifts can call customers, add or remove cash, send a shoplifter or switch on auto checkout in PC Store Together. Event list and setup steps.',
+      h1: 'PC Store Together: turn TikTok LIVE viewers into customers',
+      lead: 'BYLiveParty connects your TikTok LIVE to PC Store Together on Windows. A viewer sends a gift and a customer walks into your computer shop. Viewers can also add cash, or send a shoplifter instead.',
+      imgAlt: 'PC Store Together screenshot',
+      what: [
+        ['Call customers', 'Regular customers, a big spender, or people who want a repair, a custom build or to sell you an old PC.'],
+        ['Help the shop', 'Add cash, raise the shop level, switch on auto checkout, refill a shelf or repair customers’ PCs.'],
+        ['Prank the owner', 'Send a shoplifter, take cash, lower the shop level, switch off auto checkout or break a customer’s PC.'],
+        ['Trouble at the door', 'A dancing customer, a customer who throws things, or a protester outside the shop.']
+      ],
+      gifts: [
+        ['A small gift, such as a Rose', 'One customer walks in', 'New viewers see the result right away'],
+        ['A mid-sized gift', 'A shoplifter steals stock', 'Trouble while the shop is busy'],
+        ['A big gift', 'The shop loses one level', 'A heavy prank the whole room waits for'],
+        ['A “helper” gift', 'Cash is added to the shop', 'Viewers who want the shop to grow'],
+        ['A like goal', 'Auto checkout is switched on', 'The whole room can help without gifts']
+      ],
+      setup: [
+        'Download and install BYLiveParty, then sign up or sign in inside the app.',
+        'Close the game. Select PC Store Together in BYLiveParty and install the mod from its game page.',
+        'Pair gifts, like goals, follows or viewer joins with events. Start with one gift that calls one customer.',
+        'Load a save until you are inside the shop, then test each event and watch the result in the game.',
+        'Start your TikTok LIVE, connect the room in BYLiveParty and play.'
+      ],
+      req: ['A 64-bit Windows PC that runs the game', 'The Steam version of PC Store Together, installed on that PC', 'A BYLiveParty account, with access managed inside the app', 'A TikTok account that can go LIVE'],
+      faq: [
+        ['What does the * after an event name mean?', 'The event is still experimental, for example the shoplifter or the dancing customer. Test it with your own save before you use it on a stream.'],
+        ['Do cash and level changes affect my real save?', 'Yes. Events change the shop you are playing. If you don’t want to risk your main save, start a separate one for streaming.'],
+        ['Does it work in co-op?', 'Try it with your friends before you stream. We suggest that the streamer, with BYLiveParty installed, opens the shop and tests every event you plan to use.']
+      ]
+    }
   }
 ];
 
@@ -299,7 +437,7 @@ function page(g, lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=1">
+<link rel="stylesheet" href="/game-page.css?v=2">
 <script type="application/ld+json">${json(app)}</script>
 <script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -330,7 +468,7 @@ ${t.req.map(x => `<li>${x}</li>`).join('\n')}
 <section class="faq"><h2>${u.faq}</h2>
 ${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
 </section>
-<section><h2>${u.more}</h2><ul>${others}<li><a href="${u.guide}">${u.guideLink}</a></li><li><a href="${u.home}#games">${u.allGames}</a></li></ul></section>
+<section><h2>${u.more}</h2><ul>${others}<li><a href="${u.guide}">${u.guideLink}</a></li><li><a href="${en ? '/en' : ''}/guide/stream-pc-games-tiktok/">${en ? 'How to stream PC games on TikTok LIVE' : 'วิธีไลฟ์เกมในคอมลง TikTok'}</a></li><li><a href="${en ? '/en' : ''}/guide/tiktok-gift-price/">${en ? 'TikTok gift prices and coin calculator' : 'ราคาของขวัญ TikTok เป็นบาท'}</a></li><li><a href="${u.home}#games">${u.allGames}</a></li></ul></section>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="39" height="39" alt="" loading="lazy"><span class="brand-name">BY<span>LiveParty</span></span></a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
 </body>

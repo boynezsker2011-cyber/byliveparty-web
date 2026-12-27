@@ -1,6 +1,6 @@
 # HANDOFF: byliveparty.com
 
-อัปเดตล่าสุด: 2026-12-26 โดย Claude
+อัปเดตล่าสุด: 2026-12-27 โดย Claude
 
 ## กำลังทำอยู่ (กันแก้งานซ้อนกัน)
 
@@ -38,6 +38,13 @@
 - [ ] ทดสอบ `/games/grounded-2/` และ `/en/games/grounded-2/` ใน Search Console (โควตาตรวจของวันที่ 26 หมด)
 
 ## สิ่งที่แก้ล่าสุด
+
+### 2026-12-27 Claude
+- เพิ่มหน้าเกม HANDS OVER และ PC Store Together ไทยและอังกฤษ (`tools/build-games.cjs`) ครบทั้ง 5 เกมหลักแล้ว
+- เพิ่มคู่มือ 2 เรื่อง ไทยและอังกฤษ จากคำค้นจริงใน Google (`tools/build-guides.cjs`): `/guide/tiktok-gift-price/` (ราคาของขวัญและเครื่องคิดเลข) และ `/guide/stream-pc-games-tiktok/` (ไลฟ์เกมในคอม) ราคาเหรียญและเงื่อนไขมาจากหน้าเว็บ TikTok วันที่ 2026-12-27 ถ้า TikTok เปลี่ยน ให้แก้ `PACKS`, `CHECKED` และข้อความ
+- เชื่อมลิงก์ระหว่างหน้าแรก หน้าเกม คู่มือ ของขวัญ และราคา ครบทั้งสองภาษา
+- Search Console 11–25 ธ.ค.: 7 คลิก 20 ครั้งที่แสดง ยังไม่มีคำค้นให้ดู ควรกลับไปดูหลังเผยแพร่ 2–4 สัปดาห์
+- เจ้าของอนุมัติให้เผยแพร่งานชุดนี้แล้ว 2026-12-27
 
 ### 2026-12-26 GPT
 - Update Discord invite on BIO only: https://discord.gg/UpScQevANc. Check: node tools/check.cjs --online ALL OK. Published 2026-12-26 (Owner approved).

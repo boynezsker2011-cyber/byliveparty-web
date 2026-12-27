@@ -27,3 +27,14 @@
 .game-table tbody tr:last-child td{border-block-end:0}
 @media(max-width:800px){.game-intro{grid-template-columns:minmax(0,1fr)}.game-intro figure{max-width:600px}}
 @media(max-width:600px){.game-events{grid-template-columns:minmax(0,1fr)}.game-table th,.game-table td{padding:9px 10px;font-size:.92rem}}
+.guide-long{max-inline-size:56rem}
+.guide-long section>p+.game-table,.guide-long .gift-calc+.game-table{margin-block-start:1.2rem}
+.guide-long section>p+p,.guide-long section>ul+p,.guide-long section>ol+p{margin-block-start:.9rem}
+.guide-long section>.game-table+p{margin-block-start:.9rem}
+.game-page .faq p a{color:#fac0ff;text-decoration:underline;text-underline-offset:.2em}
+.gift-calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-block-start:1rem;padding:16px;border:1px solid var(--gold-edge);border-radius:12px;background:#1a1223}
+.gift-calc label{display:grid;gap:6px;align-content:end;font-size:.92rem;color:var(--muted)}
+.gift-calc input{width:100%;min-height:46px;padding:8px 12px;border:1px solid var(--gold-edge);border-radius:8px;background:#0e0914;color:var(--fg);font:inherit;font-size:1.05rem}
+.gift-calc input:focus-visible{outline:2px solid #fff1a4;outline-offset:2px}
+.gift-calc output{grid-column:1/-1;font-size:1.25rem;font-weight:800;color:var(--gold)}
+@media(max-width:600px){.gift-calc{grid-template-columns:minmax(0,1fr)}}

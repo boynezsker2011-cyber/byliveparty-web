@@ -74,7 +74,7 @@ function page(lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=1">
+<link rel="stylesheet" href="/game-page.css?v=2">
 <link rel="stylesheet" href="/gifts.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/gifts.js?v=2" defer></script>
@@ -101,7 +101,7 @@ ${data.gifts.map(g => card(g, u, en)).join('\n')}
 </ul>
 <button id="gift-more" class="gift-more" type="button" hidden>${u.more}</button>
 <div id="gift-bar" class="gift-bar" role="region" aria-label="${u.get}" data-picked="${u.picked}" data-busy="${u.busy}" data-fail="${u.fail}" hidden><span id="gift-picked" role="status"></span><button id="gift-get" type="button">${u.get}</button><button id="gift-clear" type="button">${u.clear}</button></div>
-<section class="gift-use"><h2>${u.use}</h2><p>${u.useText}</p><p><a href="${u.guide}">${u.useLink}</a></p><a class="btn solid" href="${u.home}#download">${u.dlApp}</a></section>
+<section class="gift-use"><h2>${u.use}</h2><p>${u.useText}</p><p><a href="${u.guide}">${u.useLink}</a> · <a href="${en ? '/en' : ''}/guide/tiktok-gift-price/">${en ? 'What are TikTok coins worth?' : 'ของขวัญราคากี่บาท? แปลงเหรียญเป็นบาท'}</a></p><a class="btn solid" href="${u.home}#download">${u.dlApp}</a></section>
 <p class="gift-note">${u.note}</p>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}">${logo(39, ' loading="lazy"')}</a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
