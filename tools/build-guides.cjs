@@ -204,7 +204,7 @@ function page(g, lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=2">
+<link rel="stylesheet" href="/game-page.css?v=3">
 <script type="application/ld+json">${json(article)}</script>
 <script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>

@@ -391,16 +391,168 @@ const games = [
         ['Does it work in co-op?', 'Try it with your friends before you stream. We suggest that the streamer, with BYLiveParty installed, opens the shop and tests every event you plan to use.']
       ]
     }
+  },
+  {
+    slug: 'super-jaidee', mini: true, name: 'ซูเปอร์ใจดี', nameEn: 'Super Jai Dee', img: '/media/mini/super-cover.webp', w: 600, h: 900,
+    th: {
+      title: 'ซูเปอร์ใจดี มินิเกมไลฟ์ TikTok ให้คนดูแกล้งคุณ | BYLiveParty',
+      desc: 'มินิเกมไลฟ์ TikTok ที่คุณต้องถูร้านให้สะอาด ส่วนคนดูส่งของขวัญมาเทขยะ ปล่อยแมลงสาบ หรือส่งหุ่นมาช่วย อยู่ในโปรแกรม BYLiveParty ไม่ต้องซื้อเกมเพิ่ม',
+      h1: 'ซูเปอร์ใจดี: คนดูแกล้ง เราก็ต้องถู!',
+      lead: 'ขับเครื่องขัดพื้นล้างซูเปอร์มาร์เก็ตให้สะอาด ระหว่างที่คนดู TikTok LIVE ส่งของขวัญมาทำร้านเลอะ หรือส่งตัวช่วยมาให้',
+      imgAlt: 'ภาพปกมินิเกมซูเปอร์ใจดี',
+      what: [
+        ['แกล้งผู้เล่น', 'เทขยะ หมาเลอะโคลน น้ำแดงหก เปลือกกล้วย ฝูงแมลงสาบ หนูขโมยขนม หรือไฟดับ'],
+        ['แกล้งหนัก', 'ฝนขยะทั้งร้าน แผ่นดินไหว รถดูดส้วม หรือขยะจากอวกาศ'],
+        ['ช่วยผู้เล่น', 'หุ่นช่วยล้าง พนักงานช่วยถู รถกวาดอัตโนมัติ สึนามิฟอง หรือหลุมดำดูดขยะ'],
+        ['ลุ้น', 'กงล้อสุ่ม และสุ่มบวกหรือลบวิน']
+      ],
+      gifts: [
+        ['ของขวัญชิ้นเล็ก เช่น กุหลาบ', 'มีขยะเพิ่มนิดหน่อย', 'แกล้งได้บ่อย คนดูใหม่กล้าลอง'],
+        ['ของขวัญระดับกลาง', 'หมาเลอะโคลนวิ่งเข้าร้าน', 'ป่วนตอนพื้นใกล้สะอาด'],
+        ['ของขวัญชิ้นใหญ่', 'ฝนขยะทั้งร้าน', 'ช่วงที่ทั้งห้องลุ้นพร้อมกัน'],
+        ['ของขวัญสายช่วย', 'หุ่นช่วยล้างหรือสึนามิฟอง', 'คนดูที่อยากให้คุณชนะ'],
+        ['ไลก์ครบยอดที่ตั้งไว้', 'กงล้อสุ่ม', 'ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม']
+      ],
+      faq: [['บังคับเกมยังไง?', 'กด W A S D หรือปุ่มลูกศรเพื่อขับ หรือกดเมาส์ค้างแล้วลาก ถ้าอยากคุยกับคนดู มีโหมดออโต้ให้เครื่องขับเอง']]
+    },
+    en: {
+      title: 'Super Jai Dee: TikTok LIVE Mini Game for PC | BYLiveParty',
+      desc: 'A TikTok LIVE mini game: you clean a supermarket while viewers send gifts to dump trash, release cockroaches or send a helper robot. Included in the app.',
+      h1: 'Super Jai Dee: viewers make the mess, you clean it up',
+      lead: 'Drive a floor scrubber through a supermarket and get it clean, while TikTok LIVE viewers send gifts that dirty the shop or send you help.',
+      imgAlt: 'Super Jai Dee mini game cover',
+      what: [
+        ['Prank the player', 'Dump trash, send a muddy dog, spill red soda, drop banana peels, release cockroaches or a snack-stealing rat, or cut the lights.'],
+        ['Bigger pranks', 'Trash rain over the whole shop, an earthquake, a sewage truck or trash from space.'],
+        ['Help the player', 'A cleaning robot, staff who mop, an automatic sweeper, a foam tsunami or a black hole that swallows trash.'],
+        ['Luck', 'A random wheel, and events that add or take away a win.']
+      ],
+      gifts: [
+        ['A small gift, such as a Rose', 'A little more trash', 'Frequent pranks that new viewers dare to try'],
+        ['A mid-sized gift', 'A muddy dog runs in', 'Trouble when the floor is nearly clean'],
+        ['A big gift', 'Trash rains over the whole shop', 'A moment the whole room waits for'],
+        ['A “helper” gift', 'A cleaning robot or a foam tsunami', 'Viewers who want you to win'],
+        ['A like goal', 'The random wheel spins', 'Viewers who don’t send gifts']
+      ],
+      faq: [['How do I control it?', 'Use W A S D or the arrow keys, or hold the mouse button and drag. There is also an auto mode, so you can talk to viewers.']]
+    }
+  },
+  {
+    slug: 'mooping-jaidee', mini: true, name: 'หมูปิ้งใจดี', nameEn: 'Moo Ping Jai Dee', img: '/media/mini/moo-cover.webp', w: 600, h: 900,
+    th: {
+      title: 'หมูปิ้งใจดี มินิเกมไลฟ์ TikTok ให้คนดูสั่งหมูปิ้ง | BYLiveParty',
+      desc: 'มินิเกมไลฟ์ TikTok เปิดร้านหมูปิ้ง คนดูส่งของขวัญมาสั่งหมู ช่วยปิ้ง หรือส่งหมาคาบหมู UFO และหมูยักษ์มาป่วน อยู่ในโปรแกรม BYLiveParty',
+      h1: 'หมูปิ้งใจดี: คนดูสั่ง เราก็ต้องปิ้ง!',
+      lead: 'เปิดร้านหมูปิ้งกลางไลฟ์ คนดู TikTok ส่งของขวัญมาสั่งหมูได้จริง คุณต้องปิ้ง พลิก และเสิร์ฟให้ทัน ก่อนที่คนดูอีกกลุ่มจะส่งอะไรมาป่วนเตา',
+      imgAlt: 'ภาพปกมินิเกมหมูปิ้งใจดี',
+      what: [
+        ['สั่งของ', 'สั่งหมูปิ้ง 10 หรือ 100 ไม้ ข้าวเหนียว ชุดหมูกับข้าว หรือเหมาหมดเตา'],
+        ['แกล้งร้าน', 'ฝนตก ไฟอ่อน หมาคาบหมู หมูดิบวิ่งหนี หนูขโมยข้าวเหนียว หรือลูกค้าจ่ายแบงก์ปลอม'],
+        ['ป่วนระดับใหญ่', 'ลิงบุกตลาด ลูกค้า 30 คนบุก เตาระเบิด UFO ดูดหมู หรือหมูยักษ์มาทวงหมูคืน'],
+        ['ช่วยร้าน', 'ลูกมือมาช่วยปิ้ง เตาเสริม เตาทองคำ มือยักษ์พลิกทั้งเตา หรือหมูสุกทั้งเตา']
+      ],
+      gifts: [
+        ['ของขวัญชิ้นเล็ก เช่น กุหลาบ', 'สั่งหมูปิ้ง 10 ไม้', 'คนดูเห็นออเดอร์ของตัวเองทันที'],
+        ['ของขวัญระดับกลาง', 'หมาคาบหมู', 'ป่วนตอนออเดอร์กำลังแน่น'],
+        ['ของขวัญชิ้นใหญ่', 'หมูยักษ์มาทวงหมูคืน', 'ช่วงไคลแมกซ์ของไลฟ์'],
+        ['ของขวัญสายช่วย', 'หมูสุกทั้งเตา', 'คนดูที่อยากให้ขายทัน'],
+        ['ไลก์ครบยอดที่ตั้งไว้', 'สั่งหมูปิ้งเพิ่ม', 'ให้คนที่ไม่ส่งของขวัญได้สั่งด้วย']
+      ],
+      faq: [['ต้องคอยพลิกหมูเองตลอดไหม?', 'ไม่ต้องครับ มีปุ่มออโต้ให้เกมปิ้งเองตอนคุยกับคนดู ถ้าเล่นเอง แค่เลื่อนเมาส์ผ่านไม้ก็พลิกได้']]
+    },
+    en: {
+      title: 'Moo Ping Jai Dee: TikTok LIVE Pork Stall Mini Game | BYLiveParty',
+      desc: 'Run a Thai grilled pork stall on TikTok LIVE. Viewers send gifts to order skewers, help you grill, or send a hungry dog, a UFO or a giant pig.',
+      h1: 'Moo Ping Jai Dee: viewers order, you grill',
+      lead: 'Open a Thai grilled pork stall in the middle of your LIVE. TikTok viewers order skewers with gifts, and you grill, flip and serve them while other viewers cause trouble.',
+      imgAlt: 'Moo Ping Jai Dee mini game cover',
+      what: [
+        ['Place an order', '10 or 100 pork skewers, sticky rice, a pork and rice set, or everything on the grill.'],
+        ['Prank the stall', 'Rain, a weak fire, a dog that steals pork, raw pork that runs away, a rice-stealing rat or a customer with fake money.'],
+        ['Bigger trouble', 'A monkey raid, 30 customers at once, an exploding grill, a UFO that sucks up the pork, or a giant pig that wants it back.'],
+        ['Help the stall', 'A helper at the grill, an extra or golden grill, a giant hand that flips everything, or a whole grill cooked at once.']
+      ],
+      gifts: [
+        ['A small gift, such as a Rose', 'An order for 10 skewers', 'Viewers see their own order right away'],
+        ['A mid-sized gift', 'A dog steals pork', 'Trouble when orders pile up'],
+        ['A big gift', 'A giant pig wants its pork back', 'The high point of the stream'],
+        ['A “helper” gift', 'Everything on the grill is cooked', 'Viewers who want you to keep up'],
+        ['A like goal', 'More skewers are ordered', 'Viewers who don’t send gifts can order too']
+      ],
+      faq: [['Do I have to flip every skewer myself?', 'No. An auto button grills for you while you talk to viewers. If you play yourself, just move the mouse over a skewer to flip it.']]
+    }
+  },
+  {
+    slug: 'rice-jaidee', mini: true, isNew: true, name: 'ทำนาใจดี', nameEn: 'Tham Na Jai Dee', img: '/media/mini/rice-cover.webp', w: 600, h: 900,
+    th: {
+      title: 'ทำนาใจดี มินิเกมไลฟ์ TikTok ปลูกข้าวให้ครบ 300 กอ | BYLiveParty',
+      desc: 'มินิเกมไลฟ์ TikTok ดำนาให้ครบ 300 กอ คนดูส่งของขวัญมาช่วยปลูก หรือปล่อยเป็ด ฝูงควาย และ UFO มาป่วนนา อยู่ในโปรแกรม BYLiveParty',
+      h1: 'ทำนาใจดี: คนดูแกล้ง เราก็ต้องปลูก!',
+      lead: 'ดำนาให้ครบ 300 กอ แล้วรักษานาไว้จนนับถอยหลังจบถึงจะได้ 1 วิน คนดู TikTok LIVE ส่งของขวัญมาช่วยปลูกก็ได้ หรือจะส่งฝูงควายมาถล่มนาก็ได้',
+      imgAlt: 'ภาพปกมินิเกมทำนาใจดี',
+      what: [
+        ['แกล้งชาวนา', 'เป็ดถอนกล้า ควายหลุด โคลนดูด หรือลื่นล้ม'],
+        ['ป่วนระดับใหญ่', 'ฝูงควายถล่ม พายุหมุน ตั๊กแตนบุก เครื่องบินรบยิงจรวด UFO ดูดข้าว หรืออุกกาบาตตกใส่นา'],
+        ['ช่วยชาวนา', 'คนดูมาช่วยดำ รถไถมาปลูก กล้าทองคำ หมาเฝ้านา หรือทัพชาวนา 8 คน'],
+        ['ลุ้น', 'วงล้อชาวนา บั้งไฟเสี่ยงทาย และเซียมซี']
+      ],
+      gifts: [
+        ['ของขวัญชิ้นเล็ก เช่น กุหลาบ', 'ช่วยดำข้าวให้', 'คนดูใหม่ช่วยได้ทันที'],
+        ['ของขวัญระดับกลาง', 'ควายหลุดเข้านา', 'ป่วนตอนใกล้ครบ 300 กอ'],
+        ['ของขวัญชิ้นใหญ่', 'อุกกาบาตตกใส่นา', 'ช่วงที่ทั้งห้องลุ้นพร้อมกัน'],
+        ['ของขวัญสายช่วย', 'ทัพชาวนาวิ่งมาช่วย 8 คน', 'คนดูที่อยากให้คุณได้วิน'],
+        ['ไลก์ครบยอดที่ตั้งไว้', 'วงล้อชาวนา', 'ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม']
+      ],
+      faq: [['เปิดโปรแกรมแล้วไม่เจอเกมนี้?', 'เกมนี้มาใน BYLiveParty 0.7.2 ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน เกมจะขึ้นในหมวดมินิเกม'], ['เล่นเองตลอดไหวไหม?', 'มีโหมดปลูกออโต้ (ปุ่ม F) และโหมดเล่นเองทั้งหมด (ปุ่ม B) ให้เกมปลูกไปตอนคุยกับคนดู']]
+    },
+    en: {
+      title: 'Tham Na Jai Dee: TikTok LIVE Rice Farming Mini Game | BYLiveParty',
+      desc: 'Plant 300 clumps of rice on TikTok LIVE while viewers send gifts to help, or send ducks, a buffalo herd and a UFO into your field. Included in the app.',
+      h1: 'Tham Na Jai Dee: plant the rice, survive the viewers',
+      lead: 'Plant 300 clumps of rice, then protect the field until the countdown ends to score a win. TikTok LIVE viewers can send gifts to help you plant, or send a buffalo herd through your work.',
+      imgAlt: 'Tham Na Jai Dee mini game cover',
+      what: [
+        ['Prank the farmer', 'Ducks that pull up seedlings, a runaway buffalo, sticky mud or a slip in the field.'],
+        ['Bigger trouble', 'A buffalo herd, a whirlwind, locusts, a fighter jet with rockets, a UFO that sucks up rice, or a meteor.'],
+        ['Help the farmer', 'Viewers who plant with you, a planting tractor, golden seedlings, a guard dog or a team of 8 farmers.'],
+        ['Luck', 'A farmer’s wheel, a fortune rocket and fortune sticks.']
+      ],
+      gifts: [
+        ['A small gift, such as a Rose', 'Some rice is planted for you', 'New viewers can help right away'],
+        ['A mid-sized gift', 'A buffalo gets loose', 'Trouble when you are close to 300'],
+        ['A big gift', 'A meteor hits the field', 'A moment the whole room waits for'],
+        ['A “helper” gift', 'A team of 8 farmers runs in', 'Viewers who want you to win'],
+        ['A like goal', 'The farmer’s wheel spins', 'Viewers who don’t send gifts']
+      ],
+      faq: [['I can’t find this game in the app', 'It arrived in BYLiveParty 0.7.2. The installer on this website is still the version before that, so open the app and update it first. The game then appears under mini games.'], ['Do I have to plant everything myself?', 'No. Press F for auto planting, or B to let the game play by itself while you talk to viewers.']]
+    }
   }
 ];
+
+// Text shared by every mini game page. Mini games are part of the app, so there is no Steam game to install.
+const MINI = {
+  th: {
+    caption: 'ภาพปกเกม · มินิเกมอยู่ในโปรแกรม BYLiveParty แล้ว',
+    setup: ['ดาวน์โหลดและติดตั้ง BYLiveParty แล้วสมัครหรือเข้าสู่ระบบในโปรแกรม', 'เปิดหมวดมินิเกม เลือกเกมนี้ แล้วเริ่มเกม', 'เลือกจอแนวตั้ง 9:16 หรือแนวนอน 16:9 ให้เข้ากับไลฟ์ของคุณ', 'ตั้งว่าของขวัญ ไลก์ หรือการติดตามจะทำอะไรในเกม แล้วกดทดสอบ', 'เปิด TikTok LIVE ด้วยโปรแกรมไลฟ์ที่ใช้อยู่ แล้วเพิ่มหน้าต่างเกมเข้าไปในฉาก'],
+    req: ['Windows 64 บิต', 'บัญชี BYLiveParty', 'บัญชี TikTok ที่เปิดไลฟ์ได้', 'ไม่ต้องซื้อเกมเพิ่ม และไม่ต้องลงม็อด'],
+    faq: [['เล่นฟรีได้ไหม?', 'ได้ครับ บัญชีฟรีตั้งของขวัญในมินิเกมได้ 5 แถว ส่วน VIP ตั้งได้ไม่จำกัด <a href="/pricing/">ดูราคา</a>']]
+  },
+  en: {
+    caption: 'Game cover. Mini games are included in BYLiveParty.',
+    setup: ['Download and install BYLiveParty, then sign up or sign in inside the app.', 'Open the mini games, choose this game and start it.', 'Pick a 9:16 portrait or 16:9 landscape screen to match your stream.', 'Choose what gifts, likes or follows do in the game, then run a test.', 'Start your TikTok LIVE with your usual streaming app and add the game window to your scene.'],
+    req: ['A 64-bit Windows PC', 'A BYLiveParty account', 'A TikTok account that can go LIVE', 'No extra game to buy and no mod to install'],
+    faq: [['Can I play for free?', 'Yes. A free account can set up 5 gift rows in a mini game. VIP has no limit. <a href="/en/pricing/">See pricing</a>'], ['Is the game in English?', 'The mini games are in Thai for now.']]
+  }
+};
 
 const json = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 function page(g, lang) {
-  const t = g[lang], u = ui[lang], en = lang === 'en';
+  const en = lang === 'en', u = g.mini ? { ...ui[lang], caption: MINI[lang].caption } : ui[lang], name = x => en && x.nameEn || x.name;
+  const t = g.mini ? { ...g[lang], setup: MINI[lang].setup, req: MINI[lang].req, faq: [...g[lang].faq, ...MINI[lang].faq] } : g[lang];
   const pth = `/games/${g.slug}/`, pen = `/en${pth}`, self = en ? pen : pth, url = SITE + self;
-  const og = SITE + (g.og || g.img);
+  const og = SITE + (g.mini ? `/media/share-${lang}.jpg` : g.og || g.img);
   const app = {
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'BYLiveParty', url,
     description: t.desc, applicationCategory: 'GameApplication', operatingSystem: 'Windows',
@@ -411,9 +563,9 @@ function page(g, lang) {
   const crumbs = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: u.homeName, item: SITE + u.home },
-      { '@type': 'ListItem', position: 2, name: g.name, item: url }]
+      { '@type': 'ListItem', position: 2, name: name(g), item: url }]
   };
-  const others = games.filter(x => x !== g).map(x => `<li><a href="${en ? '/en' : ''}/games/${x.slug}/">${x.name}</a></li>`).join('');
+  const others = games.filter(x => x !== g).map(x => `<li><a href="${en ? '/en' : ''}/games/${x.slug}/">${name(x)}</a></li>`).join('');
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -437,7 +589,7 @@ function page(g, lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=2">
+<link rel="stylesheet" href="/game-page.css?v=3">
 <script type="application/ld+json">${json(app)}</script>
 <script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -448,8 +600,8 @@ function page(g, lang) {
 <a class="skip" href="#main">${u.skip}</a>
 <header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="#download">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="${pth}" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="${pen}" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
 <main id="main" class="shell game-page">
-<nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${g.name}</span></nav>
-<header class="game-intro"><div><div class="overline">TIKTOK LIVE × ${g.name.toUpperCase()}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="#download">${u.dlTitle}</a></div>
+<nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${name(g)}</span></nav>
+<header class="game-intro${g.mini ? ' game-intro-mini' : ''}"><div><div class="overline">${g.mini ? 'BYLIVEPARTY MINI GAME' : `TIKTOK LIVE × ${g.name.toUpperCase()}`}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="#download">${u.dlTitle}</a></div>
 <figure><img src="${g.img}"${g.srcset ? ` srcset="${g.srcset}" sizes="(max-width: 800px) 100vw, 560px"` : ''} width="${g.w}" height="${g.h}" alt="${esc(t.imgAlt)}" fetchpriority="high"><figcaption class="caption">${u.caption}</figcaption></figure></header>
 <section><h2>${u.what}</h2><dl class="game-events">
 ${t.what.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('\n')}

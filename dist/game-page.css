@@ -38,3 +38,6 @@
 .gift-calc input:focus-visible{outline:2px solid #fff1a4;outline-offset:2px}
 .gift-calc output{grid-column:1/-1;font-size:1.25rem;font-weight:800;color:var(--gold)}
 @media(max-width:600px){.gift-calc{grid-template-columns:minmax(0,1fr)}}
+.game-intro-mini figure{justify-self:center;max-width:20rem}
+.game-intro-mini figcaption{text-align:center}
+@media(max-width:800px){.game-intro-mini figure{max-width:17rem;margin-inline:auto}}

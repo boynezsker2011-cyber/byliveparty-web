@@ -1,3 +1,24 @@
+// Mini game chooser. Without this script all games are shown one below the other.
+(() => {
+  const bar = document.querySelector('[data-mini-tabs]'), panels = [...document.querySelectorAll('[data-mini-panel]')];
+  if (!bar || !panels.length) return;
+  const tabs = [...bar.querySelectorAll('button')];
+  const show = (n, focus) => {
+    tabs.forEach((t, i) => { t.setAttribute('aria-selected', i === n); t.tabIndex = i === n ? 0 : -1; panels[i].hidden = i !== n; });
+    if (focus) tabs[n].focus();
+  };
+  bar.setAttribute('role', 'tablist');
+  tabs.forEach((t, i) => {
+    t.setAttribute('role', 'tab');
+    t.id = panels[i].id + '-tab';
+    panels[i].setAttribute('role', 'tabpanel');
+    panels[i].setAttribute('aria-labelledby', t.id);
+    t.addEventListener('click', () => show(i));
+    t.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); } });
+  });
+  bar.hidden = false;
+  show(0);
+})();
 (() => {
   // The page ships the video with preload="none" and no autoplay: nothing downloads until play() runs on scroll.
   const videos = [...document.querySelectorAll('[data-arcade-video]')];
