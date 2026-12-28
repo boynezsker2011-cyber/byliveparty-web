@@ -76,6 +76,9 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 30000);
   }
 
+  const said = $('gift-said');
+  let hide;
+
   const table = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ n >>> 1 : n >>> 1; return n; });
   const crc = u => { let c = ~0; for (const v of u) c = table[(c ^ v) & 255] ^ c >>> 8; return ~c >>> 0; };
   // Minimal ZIP without compression, because PNG files are already compressed. File names are plain ASCII.
@@ -96,6 +99,7 @@
     return new Blob([...parts, ...dir, end], { type: 'application/zip' });
   }
 
+  const canCopy = !!(window.ClipboardItem && navigator.clipboard?.write);
   for (const x of items) {
     const en = x.el.querySelector('small[lang=en]')?.textContent || x.name;
     x.file = `${en.normalize('NFD').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'gift'}-${x.el.dataset.id}.png`;
@@ -112,6 +116,23 @@
       setTimeout(() => { delete one.dataset.state; }, 2500);
     });
     x.box = box; x.el.prepend(label); x.el.append(one);
+    // The picture lies above the select area, so that right-click offers "Copy image". A click on it still selects.
+    x.el.querySelector('img').addEventListener('click', () => box.click());
+    if (!canCopy) continue;
+    const copy = document.createElement('button');
+    copy.className = 'gift-dl gift-copy'; copy.type = 'button'; copy.title = `${list.dataset.copy} ${x.name}`; copy.setAttribute('aria-label', copy.title);
+    copy.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg>';
+    copy.addEventListener('click', async () => {
+      if (copy.dataset.state === 'busy') return;
+      copy.dataset.state = 'busy';
+      // The picture is handed over as a promise: the browser only allows the clipboard right at the click.
+      try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': png(x) })]); copy.dataset.state = 'done'; said.textContent = fill(list.dataset.copied, { n: x.name }); }
+      catch { copy.dataset.state = 'fail'; said.textContent = list.dataset.nocopy; }
+      said.hidden = false;
+      clearTimeout(hide); hide = setTimeout(() => { said.hidden = true; }, 2500);
+      setTimeout(() => { delete copy.dataset.state; }, 2500);
+    });
+    x.el.append(copy);
   }
   clear.addEventListener('click', () => { for (const x of chosen) x.box.checked = false; chosen.clear(); showBar(); });
   get.addEventListener('click', async () => {

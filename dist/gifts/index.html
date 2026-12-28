@@ -24,9 +24,9 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
 <link rel="stylesheet" href="/game-page.css?v=3">
-<link rel="stylesheet" href="/gifts.css?v=2">
+<link rel="stylesheet" href="/gifts.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/gifts.js?v=2" defer></script>
+<script src="/gifts.js?v=3" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://byliveparty.com/"},{"@type":"ListItem","position":2,"name":"รูปของขวัญ TikTok LIVE","item":"https://byliveparty.com/gifts/"}]}</script>
 <link rel="preload" href="/fonts/kanit-thai-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/kanit-thai-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -44,8 +44,8 @@
 <label class="gift-sort"><span>เรียงตาม</span><select id="gift-sort"><option value="low">เหรียญน้อยไปมาก</option><option value="high">เหรียญมากไปน้อย</option><option value="name">ชื่อ</option></select></label>
 </form>
 <div class="gift-row"><p id="gift-count" role="status" data-found="พบ {n} แบบ" data-none="ไม่พบของขวัญที่ค้นหา ลองพิมพ์ชื่อสั้นลงหรือเลือกเหรียญทั้งหมด">พบ 869 แบบ</p><div class="gift-size" role="group" aria-label="ขนาดรูป"><span aria-hidden="true">ขนาดรูป</span><button type="button" data-size="l" aria-pressed="true">ใหญ่</button><button type="button" data-size="m" aria-pressed="false">กลาง</button><button type="button" data-size="s" aria-pressed="false">เล็ก</button></div></div>
-<p class="gift-hint">กดไอคอนมุมขวาบนเพื่อโหลดรูปทันที หรือแตะของขวัญหลายแบบเพื่อโหลดรวมเป็นไฟล์เดียว</p>
-<ul id="gift-list" class="gift-list" data-one="โหลดรูป" data-pick="เลือก">
+<p class="gift-hint">คลิกขวาที่รูป (มือถือกดค้าง) หรือกดปุ่มคัดลอกเพื่อเอารูปไปวางได้เลย ปุ่มลูกศรคือโหลดรูป แตะของขวัญหลายแบบเพื่อโหลดรวมเป็นไฟล์เดียว</p>
+<ul id="gift-list" class="gift-list" data-one="โหลดรูป" data-pick="เลือก" data-copy="คัดลอกรูป" data-copied="คัดลอกรูป {n} แล้ว กด Ctrl+V เพื่อวาง" data-nocopy="คัดลอกไม่สำเร็จ ลองคลิกขวาที่รูปแทน">
 <li class="gift" data-c="1" data-id="18812"><img src="https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/0b94442d808fc9346e4476eafc7504f7.png~tplv-obj.webp" width="96" height="96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>2026</b><span class="gift-coins">1 เหรียญ</span></li>
 <li class="gift" data-c="1" data-id="1572582"><img src="https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/053b7d4942b68ec221f85f217aefc7ea.png~tplv-obj.webp" width="96" height="96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>2027!</b><span class="gift-coins">1 เหรียญ</span></li>
 <li class="gift" data-c="1" data-id="5868"><img src="https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/0d81baeb61c15b2707fefa48d537e278~tplv-obj.webp" width="96" height="96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>กังหันลม</b><small lang="en">Windvane</small><span class="gift-coins">1 เหรียญ</span></li>
@@ -916,6 +916,7 @@
 <li class="gift" data-c="44999" data-id="9101"><img src="https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/8f471afbcebfda3841a6cc515e381f58~tplv-obj.webp" width="96" height="96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>TikTok Universe</b><span class="gift-coins">44,999 เหรียญ</span></li>
 <li class="gift" data-c="44999" data-id="9072"><img src="https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/8f471afbcebfda3841a6cc515e381f58~tplv-obj.webp" width="96" height="96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><b>TikTok Universe</b><span class="gift-coins">44,999 เหรียญ</span></li>
 </ul>
+<p id="gift-said" class="gift-said" role="status" hidden></p>
 <button id="gift-more" class="gift-more" type="button" hidden>แสดงเพิ่ม</button>
 <div id="gift-bar" class="gift-bar" role="region" aria-label="โหลดที่เลือก" data-picked="เลือกแล้ว {n} แบบ" data-busy="กำลังโหลด {a}/{n}" data-fail="โหลดไม่สำเร็จ {n} แบบ ลองอีกครั้ง" hidden><span id="gift-picked" role="status"></span><button id="gift-get" type="button">โหลดที่เลือก</button><button id="gift-clear" type="button">ล้าง</button></div>
 <section class="gift-use"><h2>เอาของขวัญไปสั่งเกมได้ด้วย</h2><p>BYLiveParty ให้คุณเลือกว่าของขวัญชิ้นไหนจะทำอะไรในเกม เช่น กุหลาบเรียกผีชาวบ้าน หรือชิ้นใหญ่เรียกบอส</p><p><a href="/guide/tiktok-live-gifts/">ดูวิธีตั้งของขวัญให้สั่งเกม</a> · <a href="/guide/tiktok-gift-price/">ของขวัญราคากี่บาท? แปลงเหรียญเป็นบาท</a></p><a class="btn solid" href="/#download">ดาวน์โหลด BYLiveParty</a></section>

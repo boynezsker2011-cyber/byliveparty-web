@@ -37,7 +37,10 @@ html:not(.js) .gift-hint{display:none}
 .gift-dl[data-state=busy]{opacity:.5}
 .gift-dl[data-state=done]{background:#1d6b43;border-color:#6fd8a0}
 .gift-dl[data-state=fail]{background:#7c1f2f;border-color:#ff9aa8}
-.gift img{margin-block-start:22px}
+.gift img{margin-block-start:34px;position:relative;z-index:1;cursor:pointer}
+.gift-copy{inset-inline-end:50px}
+.gift-said{position:fixed;inset-inline:0;inset-block-end:84px;z-index:6;width:fit-content;max-width:calc(100% - 24px);margin:0 auto;padding:10px 18px;border:1px solid var(--gold-strong);border-radius:12px;background:#24152f;color:var(--fg);box-shadow:0 10px 30px #000a;text-align:center}
+.gift-said[hidden]{display:none}
 .gift-bar{position:sticky;inset-block-end:12px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:1rem auto 0;width:fit-content;max-width:100%;padding:10px 12px 10px 18px;border:1px solid var(--gold-strong);border-radius:14px;background:#24152f;box-shadow:0 10px 30px #000a}
 .gift-bar[hidden]{display:none}
 .gift-bar button{min-height:44px;padding:8px 18px;border:1px solid #7c5a94;border-radius:10px;background:#1a1223;color:var(--fg);font:inherit;cursor:pointer}
@@ -68,3 +71,9 @@ html:not(.js) .gift-size{display:none}
 .gift-list[data-size=s] .gift-dl svg{width:15px;height:15px}
 .gift-list[data-size=s] .gift-pick input{width:16px;height:16px;inset-block-start:7px;inset-inline-start:7px}
 @media(max-width:600px){.gift-list[data-size=m]{grid-template-columns:repeat(3,minmax(0,1fr))}.gift-list[data-size=s]{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}}
+.gift-list[data-size=m] .gift img{margin-block-start:30px}
+.gift-list[data-size=s] .gift img{margin-block-start:27px}
+.gift-list[data-size=m] .gift-copy{inset-inline-end:41px}
+.gift-list[data-size=s] .gift-copy{inset-inline-end:34px}
+@media(max-width:600px){.gift-list[data-size=m] .gift-dl{width:30px;height:30px}.gift-list[data-size=m] .gift-copy{inset-inline-end:37px}.gift-list[data-size=s] .gift-dl{width:24px;height:24px;inset-inline-end:3px}.gift-list[data-size=s] .gift-copy{inset-inline-end:29px}}
+@media(max-width:380px){.gift-list[data-size=m] .gift-pick input{inset-inline-start:6px}.gift-list[data-size=m] .gift-dl{width:28px;height:28px;inset-inline-end:4px}.gift-list[data-size=m] .gift-copy{inset-inline-end:34px}.gift-list[data-size=s] .gift-pick input{inset-inline-start:4px}.gift-list[data-size=s] .gift-dl{width:22px;height:22px;inset-inline-end:2px}.gift-list[data-size=s] .gift-copy{inset-inline-end:25px}}
