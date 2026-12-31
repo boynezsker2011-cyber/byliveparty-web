@@ -1,6 +1,21 @@
 'use strict';
 
 const thaiGameEvents = {
+  dbd: [
+    ['สั่งย่อ', 'เพิ่มจำนวนครั้งที่ต้องกดย่อเข้าคิว', 'แกล้ง'],
+    ['หมุนวงล้อ', 'สุ่มจำนวนย่อจากช่องที่ตั้งไว้', 'ลุ้น'],
+    ['สุ่ม Perk', 'สุ่ม Perk 4 ช่องให้ใส่เล่นเกมถัดไป', 'ลุ้น'],
+    ['ล็อกปุ่มเดิน', 'ล็อก W A S D ตามจำนวนวินาทีที่ตั้งไว้', 'แกล้ง'],
+    ['ลดคิว', 'คนดูช่วยลดจำนวนย่อที่เหลือ', 'ช่วย']
+  ],
+  repo: [
+    ['เรียกมอนสเตอร์', 'มีชื่อและรูปคนส่งเหนือหัว', 'หลอน'],
+    ['ฝนเป็ดยาง', 'เป็ดยางตกใส่ทันที', 'ป่วน'],
+    ['ไฟดับ', 'ดับไฟให้ผู้เล่น', 'แกล้ง'],
+    ['หุ่นขโมยของ', 'ต้องวิ่งไล่เอาของคืน', 'ป่วน'],
+    ['หุ่นบอดี้การ์ด', 'มาช่วยสู้มอนสเตอร์', 'ช่วย'],
+    ['เติมเลือดเต็ม', 'ฟื้นเลือดให้ผู้เล่น', 'ช่วย']
+  ],
   grounded: [
     ['เสกแมงมุมใยกลม', 'เรียกแมงมุมมาป่วน', 'เสกสัตว์'],
     ['เสกแมงมุมตัวเล็ก', 'เพิ่มแมงมุมตัวเล็กในเกม', 'เสกสัตว์'],
@@ -61,6 +76,21 @@ const thaiGameEvents = {
   ]
 };
 const englishGameEvents = {
+  dbd: [
+    ['Add crouches', 'Add to the number of crouches you owe.', 'Prank'],
+    ['Spin the wheel', 'Draw a number of crouches from your slices.', 'Luck'],
+    ['Random perks', 'Draw four perk slots for your next match.', 'Luck'],
+    ['Lock movement', 'Lock W A S D for the seconds you set.', 'Prank'],
+    ['Shorten the queue', 'Viewers remove crouches for you.', 'Help']
+  ],
+  repo: [
+    ['Summon a monster', 'With the sender’s name and picture above it.', 'Haunt'],
+    ['Rubber duck rain', 'Ducks fall on you at once.', 'Disrupt'],
+    ['Lights out', 'Switch off the player’s light.', 'Prank'],
+    ['Thief robot', 'Chase it to get your loot back.', 'Disrupt'],
+    ['Bodyguard robot', 'Fights monsters for you.', 'Help'],
+    ['Full health', 'Restore the player’s health.', 'Help']
+  ],
   grounded: [
     ['Spawn an orb weaver', 'Send an orb weaver to disrupt the run.', 'Creature'],
     ['Spawn a spiderling', 'Add a small spider to the game.', 'Creature'],

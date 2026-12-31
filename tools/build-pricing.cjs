@@ -41,7 +41,7 @@ function card(p, i, u, en) {
   return `<li class="plan${p.best ? ' plan-best' : ''}">${p.best ? `<span class="plan-badge">${u.best}</span>` : ''}${top}<div class="plan-text"><h2>${u.plan[i]}</h2>${en ? '' : `<p>${u.days(p.days)} · ฿${p.baht}</p>`}<small>${p.days === 1 ? u.one : u.per(per)}</small></div></li>`;
 }
 
-const GAMES = [['home-sweet-home-ep2', 'Home Sweet Home EP2'], ['grounded-2', 'Grounded 2'], ['resident-evil-4', 'Resident Evil 4 Remake'], ['hands-over', 'HANDS OVER'], ['pc-store-together', 'PC Store Together']];
+const GAMES = [['home-sweet-home-ep2', 'Home Sweet Home EP2'], ['grounded-2', 'Grounded 2'], ['dead-by-daylight', 'Dead by Daylight'], ['repo', 'R.E.P.O.'], ['resident-evil-4', 'Resident Evil 4 Remake'], ['hands-over', 'HANDS OVER'], ['pc-store-together', 'PC Store Together']];
 function page(lang) {
   const u = ui[lang], en = lang === 'en', url = SITE + (en ? '/en/pricing/' : '/pricing/'), img = `${SITE}/media/share-${lang}.jpg`;
   const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.homeName, item: SITE + u.home }, { '@type': 'ListItem', position: 2, name: u.h1, item: url }] };

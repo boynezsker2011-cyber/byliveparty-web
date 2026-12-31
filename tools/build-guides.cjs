@@ -178,7 +178,7 @@ const guides = [
   }
 ];
 
-const GAMES = [['home-sweet-home-ep2', 'Home Sweet Home EP2'], ['grounded-2', 'Grounded 2'], ['resident-evil-4', 'Resident Evil 4 Remake'], ['hands-over', 'HANDS OVER'], ['pc-store-together', 'PC Store Together']];
+const GAMES = [['home-sweet-home-ep2', 'Home Sweet Home EP2'], ['grounded-2', 'Grounded 2'], ['dead-by-daylight', 'Dead by Daylight'], ['repo', 'R.E.P.O.'], ['resident-evil-4', 'Resident Evil 4 Remake'], ['hands-over', 'HANDS OVER'], ['pc-store-together', 'PC Store Together']];
 
 function page(g, lang) {
   const t = g[lang], en = lang === 'en', pre = en ? '/en' : '', home = en ? '/en/' : '/', pth = `/guide/${g.slug}/`, url = SITE + pre + pth;

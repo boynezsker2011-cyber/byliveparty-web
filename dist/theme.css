@@ -28,7 +28,7 @@ html[lang] body #games .heading h2{font-family:var(--font-head)}
 @media(min-width:721px) and (max-width:1079px){
  .game-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
  .game-grid>.game{grid-column:span 2}
- .game-grid>.game:nth-last-child(-n+2){grid-column:span 3}
+ .game-grid>.game:nth-last-child(-n+4){grid-column:span 3}
 }
 @media(min-width:721px) and (max-width:999px){
  .game .game-trigger{min-height:315px}

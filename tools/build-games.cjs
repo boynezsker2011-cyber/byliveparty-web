@@ -526,8 +526,479 @@ const games = [
       ],
       faq: [['I can’t find this game in the app', 'It arrived in BYLiveParty 0.7.2. The installer on this website is still the version before that, so open the app and update it first. The game then appears under mini games.'], ['Do I have to plant everything myself?', 'No. Press F for auto planting, or B to let the game play by itself while you talk to viewers.']]
     }
+  },
+  {
+    "slug": "dead-by-daylight",
+    "name": "Dead by Daylight",
+    "img": "/media/dbd-hero.jpg",
+    "w": 1102,
+    "h": 620,
+    "th": {
+      "title": "Dead by Daylight ให้คนดู TikTok LIVE สั่งย่อ สุ่ม Perk | BYLiveParty",
+      "desc": "ให้คนดู TikTok LIVE ส่งของขวัญสั่งย่อ หมุนวงล้อ สุ่ม Perk หรือล็อกปุ่มเดินใน Dead by Daylight โดยไม่ต้องลงม็อด พร้อมวิธีใส่จอใน TikTok LIVE Studio",
+      "h1": "Dead by Daylight: ให้คนดู TikTok LIVE สั่งย่อและสุ่ม Perk",
+      "lead": "BYLiveParty เปลี่ยนของขวัญจากไลฟ์ TikTok เป็นภารกิจระหว่างเล่น Dead by Daylight คนดูส่งของขวัญแล้วคำสั่งขึ้นบนจอไลฟ์ คุณต้องทำตาม โดยไม่ต้องลงม็อดหรือแก้ไฟล์เกม",
+      "imgAlt": "ภาพจากเกม Dead by Daylight",
+      "th2": "เกิดอะไรบนไลฟ์",
+      "what": [
+        [
+          "สั่งย่อ",
+          "ของขวัญเพิ่มจำนวนครั้งที่ต้องกดย่อเข้าคิว โปรแกรมนับการกดปุ่มย่อให้เอง และมีอันดับคนส่ง"
+        ],
+        [
+          "วงล้อ",
+          "หมุนวงล้อสุ่มจำนวนย่อ ตั้งช่องและโอกาสออกเองได้"
+        ],
+        [
+          "สุ่ม Perk",
+          "สุ่ม Perk 4 ช่องจากรายการที่คุณเลือกไว้ แล้วคุณเอาไปใส่เล่นเกมถัดไป กดชื่อเพื่อคัดลอกไปค้นในเกม"
+        ],
+        [
+          "ล็อกปุ่มเดิน",
+          "ล็อก W A S D ตามจำนวนวินาที หรือเลือกแค่โชว์นับถอยหลังโดยไม่ล็อกจริง และปลดล็อกได้ทันที"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "เพิ่มย่อเข้าคิว",
+          "คนดูใหม่เห็นผลทันที"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "หมุนวงล้อ",
+          "ลุ้นว่าจะโดนกี่ครั้ง"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "สุ่ม Perk 4 ช่อง",
+          "เปลี่ยนวิธีเล่นทั้งเกมถัดไป"
+        ],
+        [
+          "ของขวัญสายช่วย",
+          "ลดคิวย่อ",
+          "คนดูที่อยากช่วยคุณ"
+        ]
+      ],
+      "setup": [
+        "ดาวน์โหลดและติดตั้ง BYLiveParty เปิดโปรแกรมแล้วกดอัปเดตให้เป็นรุ่นล่าสุด",
+        "เลือก Dead by Daylight ในคลังเกม ไม่ต้องติดตั้งม็อด แล้วตั้งของขวัญ",
+        "กดคัดลอกลิงก์จอไลฟ์ แล้ววางใน TikTok LIVE Studio แบบแหล่งลิงก์ ตั้ง W 1840 × H 1035",
+        "กดหมุนขวา 90° หนึ่งครั้ง ขยายให้เต็มจอ แล้วกดทดสอบขึ้นจอ",
+        "เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น"
+      ],
+      "req": [
+        "Windows 64 บิต",
+        "เกม Dead by Daylight ในเครื่อง",
+        "TikTok LIVE Studio สำหรับใส่จอขึ้นไลฟ์",
+        "บัญชี BYLiveParty และสิทธิ์ใช้งานที่จัดการในโปรแกรม",
+        "บัญชี TikTok ที่เปิดไลฟ์ได้"
+      ],
+      "faq": [
+        [
+          "ต้องลงม็อดไหม จะโดนแบนไหม?",
+          "ไม่ต้องลงม็อดและไม่แก้ไฟล์เกม แต่ถ้าเปิดการล็อกปุ่มเดินจริง โปรแกรมจะกั้นปุ่มก่อนถึงเกม จึงรับรองไม่ได้ว่าระบบกันโกงของเกมจะไม่ว่าอะไร ถ้ากังวลให้เลือกแค่โชว์นับถอยหลัง"
+        ],
+        [
+          "คนดูจะเห็นอะไรบนไลฟ์?",
+          "คิวย่อ วงล้อ การ์ด Perk อันดับคนส่ง และเมนูของขวัญ คุณจัดตำแหน่ง ขนาด และธีมเองได้ ทั้งแนวตั้งและแนวนอน"
+        ],
+        [
+          "เปิดโปรแกรมแล้วไม่เจอเกมนี้?",
+          "ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน เกมจะขึ้นในคลังเกม"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Dead by Daylight TikTok LIVE Gift Challenges | BYLiveParty",
+      "desc": "TikTok LIVE gifts queue crouches, spin a wheel, draw random perks or lock your movement keys in Dead by Daylight. No mod to install.",
+      "h1": "Dead by Daylight: let TikTok LIVE viewers set the challenges",
+      "lead": "BYLiveParty turns TikTok LIVE gifts into challenges while you play Dead by Daylight. A viewer sends a gift, the task appears on your stream and you do it. No mod to install and no game files changed.",
+      "imgAlt": "Dead by Daylight screenshot",
+      "th2": "What happens on the stream",
+      "what": [
+        [
+          "Crouch queue",
+          "Gifts add crouches you have to perform. The app counts your crouch key and ranks the senders."
+        ],
+        [
+          "Wheel",
+          "Spin for a number of crouches. You set the slices and how often each one comes up."
+        ],
+        [
+          "Random perks",
+          "Draw four perk slots from the perks you allow, then equip them in your next match. Click a name to copy it."
+        ],
+        [
+          "Movement lock",
+          "Lock W A S D for a few seconds, or only show a countdown. You can unlock at once."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "Crouches are added to the queue",
+          "New viewers see the result right away"
+        ],
+        [
+          "A mid-sized gift",
+          "The wheel spins",
+          "Suspense over how many you get"
+        ],
+        [
+          "A big gift",
+          "Four random perk slots",
+          "Changes how you play the next match"
+        ],
+        [
+          "A “helper” gift",
+          "The crouch queue gets shorter",
+          "Viewers who want to help you"
+        ]
+      ],
+      "setup": [
+        "Download and install BYLiveParty, open it and update to the latest version.",
+        "Choose Dead by Daylight in the library. There is no mod to install. Set up your gifts.",
+        "Copy the LIVE screen link and add it in TikTok LIVE Studio as a link source, W 1840 × H 1035.",
+        "Rotate it 90° to the right once, stretch it to fill the screen and run a test.",
+        "Start your TikTok LIVE, connect the room in BYLiveParty and play."
+      ],
+      "req": [
+        "A 64-bit Windows PC",
+        "Dead by Daylight installed on that PC",
+        "TikTok LIVE Studio to put the screen on your stream",
+        "A BYLiveParty account, with access managed inside the app",
+        "A TikTok account that can go LIVE"
+      ],
+      "faq": [
+        [
+          "Do I need a mod? Can I get banned?",
+          "There is no mod and no game file is changed. If you turn on the real movement lock, the app blocks the keys before they reach the game, so we cannot promise the game’s anti-cheat will accept it. If in doubt, show the countdown only."
+        ],
+        [
+          "What do viewers see?",
+          "The crouch queue, wheel, perk cards, sender ranking and a gift menu. You choose position, size and theme, in portrait or landscape."
+        ],
+        [
+          "I can’t find this game in the app",
+          "The installer on this website is an earlier version. Open the app and update it first, and the game appears in the library."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "repo",
+    "name": "R.E.P.O.",
+    "img": "/media/repo-hero.jpg",
+    "w": 1102,
+    "h": 620,
+    "th": {
+      "title": "R.E.P.O. ให้คนดู TikTok LIVE เรียกมอนสเตอร์แกล้งคุณ | BYLiveParty",
+      "desc": "ต่อ TikTok LIVE กับเกม R.E.P.O. ให้คนดูส่งของขวัญเรียกมอนสเตอร์ เสกของ สุ่มวงล้อ หรือส่งหุ่นมาช่วยและป่วน พร้อมวิธีติดตั้งม็อดในโปรแกรม",
+      "h1": "R.E.P.O.: ให้คนดู TikTok LIVE ส่งของขวัญแกล้งคุณ",
+      "lead": "BYLiveParty เชื่อมไลฟ์ TikTok กับ R.E.P.O. บน Windows คนดูเรียกมอนสเตอร์ที่มีชื่อและรูปของตัวเองอยู่เหนือหัว เสกของ หรือส่งหุ่นมาช่วยและป่วนได้",
+      "imgAlt": "ภาพจากเกม R.E.P.O.",
+      "what": [
+        [
+          "เรียกมอนสเตอร์",
+          "เลือกตัวเองหรือสุ่มตามระดับ 3 ระดับ มีชื่อ รูปคนส่ง และหลอดเลือดเหนือหัว"
+        ],
+        [
+          "แกล้งผู้เล่น",
+          "ล้มกลิ้ง ลมพัดปลิว ไฟดับ เดินช้าเหมือนเต่า ฝนเป็ดยาง วาร์ปไปที่สุ่ม ของในมือพัง หรือระเบิดหล่นข้างตัว"
+        ],
+        [
+          "ช่วยผู้เล่น",
+          "เติมเลือด วิ่งไม่เหนื่อย ของไม่แตก ผีหยุดนิ่ง วาร์ปกลับรถ หรืออมตะ 15 วินาที"
+        ],
+        [
+          "หุ่นจากคนดู",
+          "หุ่นขโมยของ กอดไม่ปล่อย ถือระเบิด บอดี้การ์ด ปากมาก ขนของ หมอ และหุ่นสองหน้า"
+        ],
+        [
+          "เสกของ",
+          "ไอเทมและของมีค่าในเกม เลือกเองหรือสุ่มด้วยวงล้อและการ์ด"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "ฝนเป็ดยาง หรือสุ่มของขายราคาถูก",
+          "ป่วนได้บ่อยโดยไม่หนักเกินไป"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "หุ่นขโมยของมาป่วน",
+          "ต้องวิ่งไล่เอาของคืน"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "สุ่มมอนสเตอร์ระดับ 3",
+          "ช่วงที่ทั้งห้องลุ้นพร้อมกัน"
+        ],
+        [
+          "ของขวัญสายช่วย",
+          "หุ่นบอดี้การ์ดหรือหุ่นหมอ",
+          "คนดูที่อยากให้รอด"
+        ],
+        [
+          "ไลก์ครบยอดที่ตั้งไว้",
+          "สุ่มไอเทม",
+          "ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม"
+        ]
+      ],
+      "setup": [
+        "ดาวน์โหลดและติดตั้ง BYLiveParty เปิดโปรแกรมแล้วกดอัปเดตให้เป็นรุ่นล่าสุด",
+        "ปิดเกมก่อน เลือก R.E.P.O. ในคลังเกม แล้วกดติดตั้งม็อด ไฟล์อยู่ในโปรแกรมครบแล้ว",
+        "จับคู่ของขวัญ ไลก์ การติดตาม หรือการเข้าห้องกับเหตุการณ์",
+        "เปิดเกม เล่นคนเดียวหรือสร้างห้อง เข้าด่าน แล้วกดทดสอบทีละรายการ",
+        "เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น"
+      ],
+      "req": [
+        "Windows 64 บิต ที่เปิดเกมได้",
+        "R.E.P.O. เวอร์ชัน Steam ที่ติดตั้งในเครื่อง",
+        "ถ้าเล่นกับเพื่อน เครื่องที่ลง BYLiveParty ต้องเป็นเจ้าของห้อง",
+        "บัญชี BYLiveParty และสิทธิ์ใช้งานที่จัดการในโปรแกรม",
+        "บัญชี TikTok ที่เปิดไลฟ์ได้"
+      ],
+      "faq": [
+        [
+          "มีภาพบนจอไลฟ์ให้คนดูไหม?",
+          "มีครับ แจ้งเตือนว่าใครส่งอะไร และตารางบอกว่าของขวัญไหนทำอะไร คัดลอกลิงก์ไปวางใน TikTok LIVE Studio"
+        ],
+        [
+          "ม็อดลบเซฟหรือม็อดอื่นไหม?",
+          "ไม่ครับ การติดตั้งและถอนแตะเฉพาะไฟล์ของ BYLiveParty ถ้าเกมมีตัวโหลดม็อดของโปรแกรมอื่นอยู่ ระบบจะไม่เขียนทับ"
+        ],
+        [
+          "เปิดโปรแกรมแล้วไม่เจอเกมนี้?",
+          "ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน เกมจะขึ้นในคลังเกม"
+        ]
+      ]
+    },
+    "en": {
+      "title": "R.E.P.O. TikTok LIVE Gifts: Spawn Monsters | BYLiveParty",
+      "desc": "Connect TikTok LIVE to R.E.P.O. so viewers’ gifts spawn monsters, drop items, spin a wheel or send robots to help or cause trouble. Setup steps and FAQ.",
+      "h1": "R.E.P.O.: let TikTok LIVE viewers prank you with gifts",
+      "lead": "BYLiveParty connects your TikTok LIVE to R.E.P.O. on Windows. Viewers summon monsters that carry their name and picture, drop items, or send robots to help you or cause trouble.",
+      "imgAlt": "R.E.P.O. screenshot",
+      "what": [
+        [
+          "Summon monsters",
+          "Pick one or draw by three levels, with the sender’s name, picture and a health bar above it."
+        ],
+        [
+          "Prank the player",
+          "Trip, get blown away, lights out, turtle speed, rubber duck rain, a random warp, a broken item or a bomb at your feet."
+        ],
+        [
+          "Help the player",
+          "Health, endless sprint, unbreakable loot, frozen monsters, a warp back to the truck or 15 seconds of invincibility."
+        ],
+        [
+          "Viewer robots",
+          "A thief, a hugger, a bomber, a bodyguard, a chatterbox, a porter, a doctor and a two-faced robot."
+        ],
+        [
+          "Spawn things",
+          "Items and valuables from the game, chosen or drawn with a wheel or cards."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "Rubber duck rain or a cheap random valuable",
+          "Frequent chaos that stays manageable"
+        ],
+        [
+          "A mid-sized gift",
+          "The thief robot shows up",
+          "You have to chase it for your loot"
+        ],
+        [
+          "A big gift",
+          "A random level 3 monster",
+          "A moment the whole room waits for"
+        ],
+        [
+          "A “helper” gift",
+          "The bodyguard or doctor robot",
+          "Viewers who want you to survive"
+        ],
+        [
+          "A like goal",
+          "A random item",
+          "Viewers who don’t send gifts"
+        ]
+      ],
+      "setup": [
+        "Download and install BYLiveParty, open it and update to the latest version.",
+        "Close the game. Choose R.E.P.O. in the library and install the mod. The files are already in the app.",
+        "Pair gifts, like goals, follows or viewer joins with events.",
+        "Start the game, play solo or host a room, enter a level and test each event.",
+        "Start your TikTok LIVE, connect the room in BYLiveParty and play."
+      ],
+      "req": [
+        "A 64-bit Windows PC that runs the game",
+        "The Steam version of R.E.P.O., installed on that PC",
+        "In co-op, the PC with BYLiveParty must host the room",
+        "A BYLiveParty account, with access managed inside the app",
+        "A TikTok account that can go LIVE"
+      ],
+      "faq": [
+        [
+          "Is there anything on screen for viewers?",
+          "Yes. Gift notices showing who sent what, and a table of what each gift does. Copy the link into TikTok LIVE Studio."
+        ],
+        [
+          "Does the mod touch my saves or other mods?",
+          "No. Install and remove only change BYLiveParty files. If another program’s mod loader is already there, it is not overwritten."
+        ],
+        [
+          "I can’t find this game in the app",
+          "The installer on this website is an earlier version. Open the app and update it first, and the game appears in the library."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "rubber-jaidee",
+    "mini": true,
+    "soon": true,
+    "name": "กรีดยาง",
+    "nameEn": "Rubber Tapping",
+    "img": "/media/mini/rubber-cover.jpg",
+    "w": 600,
+    "h": 900,
+    "th": {
+      "title": "กรีดยาง มินิเกมไลฟ์ TikTok สวนยางกลางคืน เร็วๆ นี้ | BYLiveParty",
+      "desc": "มินิเกมไลฟ์ TikTok กรีดยางกลางคืน คนดูส่งของขวัญมาช่วยกรีด หรือปล่อยหมูป่า ยางรถยักษ์ และอุกกาบาตมาป่วน กำลังจะมาใน BYLiveParty",
+      "h1": "กรีดยาง: คนดูแกล้ง เราก็ต้องกรีด! (เร็วๆ นี้)",
+      "lead": "ถือมีดกรีดยางเข้าสวนตอนกลางคืน กรีดครบ 30 ต้นได้ 1 วิน คนดู TikTok LIVE ส่งของขวัญมาช่วยหรือมาป่วนได้ เกมนี้ยังไม่เปิดให้เล่น กำลังจะมาในโปรแกรม",
+      "imgAlt": "ภาพจากมินิเกมกรีดยาง",
+      "what": [
+        [
+          "แกล้งคนกรีด",
+          "โจรขโมยน้ำยาง หมูป่า งู ลิงปาถ้วย ฝูงแตน หรือยางรถยักษ์กลิ้งมา"
+        ],
+        [
+          "ป่วนระดับใหญ่",
+          "ช้างป่า พายุ ฟ้าผ่า ทอร์นาโด ยักษ์น้ำยาง หรือฝนอุกกาบาต"
+        ],
+        [
+          "ช่วยคนกรีด",
+          "ลูกมือช่วยกรีด มีดคม หมาเฝ้าสวน ต้นยางทองคำ หรือทีมช่วย 8 คน"
+        ],
+        [
+          "ลุ้น",
+          "วงล้อเสี่ยงดวง"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "ปลูกต้นยางเพิ่มให้ต้องกรีด",
+          "คนดูเห็นชื่อตัวเองบนต้น"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "หมูป่าบุกสวน",
+          "ป่วนตอนใกล้ครบ"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "ฝนอุกกาบาต",
+          "ช่วงที่ทั้งห้องลุ้นพร้อมกัน"
+        ],
+        [
+          "ของขวัญสายช่วย",
+          "มีดยักษ์ฟันทีละหลายต้น",
+          "คนดูที่อยากให้คุณได้วิน"
+        ]
+      ],
+      "faq": [
+        [
+          "บังคับเกมยังไง?",
+          "เดินด้วย W A S D กดเมาส์ค้างเพื่อกรีด และกด Space ใช้มีดยักษ์"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Rubber Tapping: TikTok LIVE Mini Game, Coming Soon | BYLiveParty",
+      "desc": "A TikTok LIVE mini game set in a Thai rubber plantation at night. Viewers send gifts to help you tap or to send boars, giant tyres and meteors. Coming soon.",
+      "h1": "Rubber Tapping: viewers prank, you tap (coming soon)",
+      "lead": "Walk into a Thai rubber plantation at night. Tap 30 trees to score a win while TikTok LIVE viewers send gifts to help or cause trouble. This game is not playable yet and is coming to the app.",
+      "imgAlt": "Rubber tapping mini game screenshot",
+      "what": [
+        [
+          "Prank the tapper",
+          "A latex thief, a wild boar, a snake, a cup-throwing monkey, hornets or a giant rolling tyre."
+        ],
+        [
+          "Bigger trouble",
+          "A wild elephant, a storm, lightning, a tornado, a latex giant or a meteor shower."
+        ],
+        [
+          "Help the tapper",
+          "A helper, a sharp knife, a guard dog, golden trees or a team of eight."
+        ],
+        [
+          "Luck",
+          "A wheel of fortune."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "More trees are planted for you to tap",
+          "Viewers see their name on the tree"
+        ],
+        [
+          "A mid-sized gift",
+          "A wild boar charges in",
+          "Trouble when you are nearly done"
+        ],
+        [
+          "A big gift",
+          "A meteor shower",
+          "A moment the whole room waits for"
+        ],
+        [
+          "A “helper” gift",
+          "A giant knife cuts several trees at once",
+          "Viewers who want you to win"
+        ]
+      ],
+      "faq": [
+        [
+          "How do I control it?",
+          "Walk with W A S D, hold the mouse button to tap and press Space for the giant knife."
+        ]
+      ]
+    }
   }
 ];
+
+const SOON = {
+  "th": {
+    "caption": "ภาพจากเกมระหว่างพัฒนา ของจริงอาจต่างจากนี้",
+    "setup": "จะเล่นได้ยังไง",
+    "steps": [
+      "รอประกาศอัปเดตใน Discord ของ BYLiveParty",
+      "เมื่อเกมออกแล้ว เปิดโปรแกรมแล้วกดอัปเดต เกมจะขึ้นในหมวดมินิเกม"
+    ],
+    "back": "ดูมินิเกมที่เล่นได้แล้ว"
+  },
+  "en": {
+    "caption": "Picture from the game in development. The released game may differ.",
+    "setup": "When can I play?",
+    "steps": [
+      "Watch for the update announcement in the BYLiveParty Discord.",
+      "Once it is out, open the app and update it. The game appears under mini games."
+    ],
+    "back": "See the mini games you can play now"
+  }
+};
 
 // Text shared by every mini game page. Mini games are part of the app, so there is no Steam game to install.
 const MINI = {
@@ -550,7 +1021,9 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 function page(g, lang) {
   const en = lang === 'en', u = g.mini ? { ...ui[lang], caption: MINI[lang].caption } : ui[lang], name = x => en && x.nameEn || x.name;
-  const t = g.mini ? { ...g[lang], setup: MINI[lang].setup, req: MINI[lang].req, faq: [...g[lang].faq, ...MINI[lang].faq] } : g[lang];
+  const soon = g.soon && SOON[lang];
+  const t = soon ? { ...g[lang], setup: soon.steps, req: MINI[lang].req } : g.mini ? { ...g[lang], setup: MINI[lang].setup, req: MINI[lang].req, faq: [...g[lang].faq, ...MINI[lang].faq] } : g[lang];
+  if (soon) u.caption = soon.caption;
   const pth = `/games/${g.slug}/`, pen = `/en${pth}`, self = en ? pen : pth, url = SITE + self;
   const og = SITE + (g.mini ? `/media/share-${lang}.jpg` : g.og || g.img);
   const app = {
@@ -590,33 +1063,33 @@ function page(g, lang) {
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
 <link rel="stylesheet" href="/game-page.css?v=3">
-<script type="application/ld+json">${json(app)}</script>
-<script type="application/ld+json">${json(crumbs)}</script>
+${soon ? '' : `<script type="application/ld+json">${json(app)}</script>
+`}<script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/theme.css?v=4">
 </head>
 <body${en ? ' class="en-page"' : ''}>
 <a class="skip" href="#main">${u.skip}</a>
-<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="#download">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="${pth}" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="${pen}" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
+<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="${soon ? u.home : '#download'}">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="${pth}" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="${pen}" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
 <main id="main" class="shell game-page">
 <nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${name(g)}</span></nav>
-<header class="game-intro${g.mini ? ' game-intro-mini' : ''}"><div><div class="overline">${g.mini ? 'BYLIVEPARTY MINI GAME' : `TIKTOK LIVE × ${g.name.toUpperCase()}`}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="#download">${u.dlTitle}</a></div>
+<header class="game-intro${g.mini ? ' game-intro-mini' : ''}"><div><div class="overline">${g.mini ? 'BYLIVEPARTY MINI GAME' : `TIKTOK LIVE × ${g.name.toUpperCase()}`}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="${soon ? u.home + '#mini-games' : '#download'}">${soon ? soon.back : u.dlTitle}</a></div>
 <figure><img src="${g.img}"${g.srcset ? ` srcset="${g.srcset}" sizes="(max-width: 800px) 100vw, 560px"` : ''} width="${g.w}" height="${g.h}" alt="${esc(t.imgAlt)}" fetchpriority="high"><figcaption class="caption">${u.caption}</figcaption></figure></header>
 <section><h2>${u.what}</h2><dl class="game-events">
 ${t.what.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('\n')}
 </dl></section>
 <section><h2>${u.gifts}</h2><p>${u.giftsIntro}</p>
-<div class="game-table" role="region" aria-label="${u.gifts}" tabindex="0"><table><thead><tr><th scope="col">${u.th1}</th><th scope="col">${u.th2}</th><th scope="col">${u.th3}</th></tr></thead><tbody>
+<div class="game-table" role="region" aria-label="${u.gifts}" tabindex="0"><table><thead><tr><th scope="col">${u.th1}</th><th scope="col">${t.th2 || u.th2}</th><th scope="col">${u.th3}</th></tr></thead><tbody>
 ${t.gifts.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('\n')}
 </tbody></table></div></section>
-<section><h2>${u.setup}</h2><ol>
+<section><h2>${soon ? soon.setup : u.setup}</h2><ol>
 ${t.setup.map(x => `<li>${x}</li>`).join('\n')}
-</ol><p>${u.help}</p></section>
+</ol>${soon ? '' : `<p>${u.help}</p>`}</section>
 <section><h2>${u.req}</h2><ul>
 ${t.req.map(x => `<li>${x}</li>`).join('\n')}
 </ul></section>
-<section id="download"><div class="download"><div><div class="overline">BYLiveParty FOR WINDOWS</div><h2>${u.dlTitle}</h2><p>${u.dl1}</p><p>${u.dl2}</p><details class="download-details"><summary>${u.dlDetails}</summary><p>SHA-256: <code style="overflow-wrap:anywhere">${release.sha256}</code></p></details></div><div><a class="btn solid" id="download-button" href="${release.url}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>${u.download}</a><div class="availability"><i></i> ${u.dlAvail}</div></div></div></section>
+${soon ? '' : `<section id="download"><div class="download"><div><div class="overline">BYLiveParty FOR WINDOWS</div><h2>${u.dlTitle}</h2><p>${u.dl1}</p><p>${u.dl2}</p><details class="download-details"><summary>${u.dlDetails}</summary><p>SHA-256: <code style="overflow-wrap:anywhere">${release.sha256}</code></p></details></div><div><a class="btn solid" id="download-button" href="${release.url}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>${u.download}</a><div class="availability"><i></i> ${u.dlAvail}</div></div></div></section>`}
 <section class="faq"><h2>${u.faq}</h2>
 ${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
 </section>
