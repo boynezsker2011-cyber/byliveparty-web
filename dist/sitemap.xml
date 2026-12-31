@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://byliveparty.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://byliveparty.com/guide/tiktok-live-gifts/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-live-gifts/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-live-gifts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/guide/tiktok-live-gifts/"/>
@@ -71,20 +71,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/resident-evil-4/"/>
   </url>
   <url>
-    <loc>https://byliveparty.com/gifts/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/gifts/"/>
-  </url>
-  <url>
-    <loc>https://byliveparty.com/en/gifts/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/gifts/"/>
-  </url>
-  <url>
     <loc>https://byliveparty.com/pricing/</loc>
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/pricing/"/>
@@ -125,20 +111,6 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/pc-store-together/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/pc-store-together/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/pc-store-together/"/>
-  </url>
-  <url>
-    <loc>https://byliveparty.com/guide/tiktok-gift-price/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
-  </url>
-  <url>
-    <loc>https://byliveparty.com/en/guide/tiktok-gift-price/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
   </url>
   <url>
     <loc>https://byliveparty.com/guide/stream-pc-games-tiktok/</loc>
@@ -195,5 +167,137 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/rice-jaidee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/rice-jaidee/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/rice-jaidee/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/de/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/es/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/id/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/zh/gifts/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/gifts/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/de/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/es/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/id/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/zh/guide/tiktok-gift-price/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://byliveparty.com/de/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://byliveparty.com/es/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://byliveparty.com/id/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
   </url>
 </urlset>

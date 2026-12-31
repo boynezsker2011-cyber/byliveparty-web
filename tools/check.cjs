@@ -40,6 +40,9 @@ for (const [url, h] of Object.entries(pages)) {
     const other = alts[l] && pages[alts[l].replace(SITE, '')];
     if (!other || !other.includes(`href="${SITE + url}"`)) bad(url, `hreflang ${l} does not link back`);
   }
+  for (const [l, a] of Object.entries(alts)) if (!pages[a.replace(SITE, '')]?.includes(`href="${SITE + url}"`)) bad(url, `hreflang ${l} target missing or does not link back`);
+  const share = attr(h, /property="og:image" content="([^"]+)"/);
+  if (share && !fs.existsSync(resolve(new URL(share).pathname))) bad(url, `missing og:image ${share}`);
   for (const m of h.matchAll(/<img [^>]*>/g)) if (!/ width="/.test(m[0]) || !/ height="/.test(m[0])) bad(url, `img without size: ${m[0].slice(0, 80)}`);
 }
 const titles = Object.entries(pages).map(([u, h]) => [attr(h, /<title>([^<]+)/), u]);
