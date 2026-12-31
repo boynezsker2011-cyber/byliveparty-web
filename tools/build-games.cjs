@@ -864,17 +864,17 @@ const games = [
   {
     "slug": "rubber-jaidee",
     "mini": true,
-    "soon": true,
+    
     "name": "กรีดยาง",
     "nameEn": "Rubber Tapping",
     "img": "/media/mini/rubber-cover.jpg",
     "w": 600,
     "h": 900,
     "th": {
-      "title": "กรีดยาง มินิเกมไลฟ์ TikTok สวนยางกลางคืน เร็วๆ นี้ | BYLiveParty",
-      "desc": "มินิเกมไลฟ์ TikTok กรีดยางกลางคืน คนดูส่งของขวัญมาช่วยกรีด หรือปล่อยหมูป่า ยางรถยักษ์ และอุกกาบาตมาป่วน กำลังจะมาใน BYLiveParty",
-      "h1": "กรีดยาง: คนดูแกล้ง เราก็ต้องกรีด! (เร็วๆ นี้)",
-      "lead": "ถือมีดกรีดยางเข้าสวนตอนกลางคืน กรีดครบ 30 ต้นได้ 1 วิน คนดู TikTok LIVE ส่งของขวัญมาช่วยหรือมาป่วนได้ เกมนี้ยังไม่เปิดให้เล่น กำลังจะมาในโปรแกรม",
+      "title": "กรีดยาง มินิเกมไลฟ์ TikTok สวนยางกลางคืน | BYLiveParty",
+      "desc": "มินิเกมไลฟ์ TikTok กรีดยางกลางคืน คนดูส่งของขวัญมาช่วยกรีด หรือปล่อยหมูป่า ยางรถยักษ์ และอุกกาบาตมาป่วน เล่นได้แล้วใน BYLiveParty",
+      "h1": "กรีดยาง: คนดูแกล้ง เราก็ต้องกรีด!",
+      "lead": "ถือมีดกรีดยางเข้าสวนตอนกลางคืน กรีดครบ 30 ต้นได้ 1 วิน คนดู TikTok LIVE ส่งของขวัญมาช่วยหรือมาป่วนได้ เล่นได้แล้วในโปรแกรม BYLiveParty รุ่น 0.7.9 ขึ้นไป",
       "imgAlt": "ภาพจากมินิเกมกรีดยาง",
       "what": [
         [
@@ -918,16 +918,20 @@ const games = [
       ],
       "faq": [
         [
+          "ไม่เห็นเกมนี้ในโปรแกรม?",
+          "อัปเดตโปรแกรมเป็นรุ่น 0.7.9 ขึ้นไป แล้วเปิดหมวดมินิเกม"
+        ],
+        [
           "บังคับเกมยังไง?",
           "เดินด้วย W A S D กดเมาส์ค้างเพื่อกรีด และกด Space ใช้มีดยักษ์"
         ]
       ]
     },
     "en": {
-      "title": "Rubber Tapping: TikTok LIVE Mini Game, Coming Soon | BYLiveParty",
-      "desc": "A TikTok LIVE mini game set in a Thai rubber plantation at night. Viewers send gifts to help you tap or to send boars, giant tyres and meteors. Coming soon.",
-      "h1": "Rubber Tapping: viewers prank, you tap (coming soon)",
-      "lead": "Walk into a Thai rubber plantation at night. Tap 30 trees to score a win while TikTok LIVE viewers send gifts to help or cause trouble. This game is not playable yet and is coming to the app.",
+      "title": "Rubber Tapping: TikTok LIVE Mini Game | BYLiveParty",
+      "desc": "A TikTok LIVE mini game set in a Thai rubber plantation at night. Viewers send gifts to help you tap or to send boars, giant tyres and meteors. Play it in BYLiveParty.",
+      "h1": "Rubber Tapping: viewers prank, you tap",
+      "lead": "Walk into a Thai rubber plantation at night. Tap 30 trees to score a win while TikTok LIVE viewers send gifts to help or cause trouble. It is in the BYLiveParty app from version 0.7.9.",
       "imgAlt": "Rubber tapping mini game screenshot",
       "what": [
         [
@@ -970,6 +974,10 @@ const games = [
         ]
       ],
       "faq": [
+        [
+          "I cannot find this game in the app.",
+          "Update the app to version 0.7.9 or later, then open the mini games."
+        ],
         [
           "How do I control it?",
           "Walk with W A S D, hold the mouse button to tap and press Space for the giant knife."
