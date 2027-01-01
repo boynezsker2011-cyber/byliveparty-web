@@ -1104,7 +1104,7 @@ ${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`)
 <section><h2>${u.more}</h2><ul>${others}<li><a href="${u.guide}">${u.guideLink}</a></li><li><a href="${en ? '/en' : ''}/guide/stream-pc-games-tiktok/">${en ? 'How to stream PC games on TikTok LIVE' : 'วิธีไลฟ์เกมในคอมลง TikTok'}</a></li><li><a href="${en ? '/en' : ''}/guide/tiktok-gift-price/">${en ? 'TikTok gift prices and coin calculator' : 'ราคาของขวัญ TikTok เป็นบาท'}</a></li><li><a href="${u.home}#games">${u.allGames}</a></li></ul></section>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="39" height="39" alt="" loading="lazy"><span class="brand-name">BY<span>LiveParty</span></span></a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
-</body>
+${soon ? '' : '<script src="/install-help.js?v=1" defer></script>\n'}</body>
 </html>
 `;
 }
