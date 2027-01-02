@@ -1,7 +1,9 @@
-﻿# For a computer without Git.
+# For a computer without Git.
 #   tools\sync.ps1 get  E:\some\empty-folder    download the newest main
 #   tools\sync.ps1 pack E:\that\folder          check it, then make site.zip next to the folder
 # Upload site.zip to the repository root; the "Unpack site.zip" workflow does the rest.
+# Videos (dist/media/video) are left out of the zip (browser upload limit 10 MB):
+# upload a new or changed video to that folder on GitHub directly.
 param([Parameter(Mandatory)][ValidateSet('get','pack')]$Action,[Parameter(Mandatory)][string]$Folder)
 $ErrorActionPreference='Stop'
 $repo='boynezsker2011-cyber/byliveparty-web'
@@ -26,6 +28,6 @@ if($Action -eq 'get'){
   $z=[IO.Compression.ZipFile]::Open($out,'Create')
   try { Get-ChildItem $Folder -Recurse -File -Force | ForEach-Object {
     $n=$_.FullName.Substring($Folder.Length+1).Replace('\','/')
-    if($n -notmatch '^(\.github|\.git|node_modules|\.openai|bio-project)/|^site\.zip$|\.log$|(^|/)\.env'){ [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($z,$_.FullName,$n) } } } finally { $z.Dispose() }
+    if($n -notmatch '^(\.github|\.git|node_modules|\.openai|bio-project|dist/media/video)/|^site\.zip$|\.log$|(^|/)\.env'){ [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($z,$_.FullName,$n) } } } finally { $z.Dispose() }
   "Made $out ($((Get-Item $out).Length) bytes) from $base"
 }
