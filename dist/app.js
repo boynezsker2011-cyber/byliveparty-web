@@ -190,6 +190,22 @@ const eventImage = document.getElementById('event-image');
 const eventList = document.getElementById('event-list');
 const eventCount = document.getElementById('event-count');
 let eventOpener;
+// Games that have a finished clip play it, muted, beside the event list.
+const gameClips = {beach: '/media/video/beachhead-popup.mp4', repo: '/media/video/repo-popup.mp4'};
+function showEventClip(game, title) {
+  eventDialog.querySelector('.event-clip')?.remove();
+  eventDialog.classList.toggle('has-clip', !!gameClips[game]);
+  if (!gameClips[game]) return;
+  const video = document.createElement('video');
+  video.className = 'event-clip';
+  video.muted = video.loop = video.playsInline = true;
+  video.disablePictureInPicture = true;
+  video.setAttribute('aria-label', english ? title + ' gameplay clip, no sound' : 'คลิปตัวอย่างเกม ' + title + ' ไม่มีเสียง');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) video.controls = true;
+  else video.autoplay = true;
+  video.src = gameClips[game];
+  eventDialog.append(video);
+}
 function openEvents(button, opener = button) {
     eventOpener = opener;
     eventTitle.textContent = button.querySelector('h3').textContent;
@@ -208,12 +224,16 @@ function openEvents(button, opener = button) {
       li.append(badge, title, note);
       return li;
     }));
+    showEventClip(button.dataset.game, eventTitle.textContent);
     if (!eventDialog.open) eventDialog.showModal();
     eventDialog.scrollTop = 0;
 }
 const gameButtons = Array.from(document.querySelectorAll('.game-trigger'));
 for (const button of gameButtons) button.addEventListener('click', () => openEvents(button));
-eventDialog.addEventListener('close', () => eventOpener?.focus());
+eventDialog.addEventListener('close', () => {
+  if (!eventDialog.open) eventDialog.querySelector('.event-clip')?.remove();
+  eventOpener?.focus();
+});
 
 const showcase = document.querySelector('#showcase.showcase');
 if (showcase) {

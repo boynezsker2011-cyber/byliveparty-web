@@ -20,6 +20,11 @@
 
 หน้าที่หลัก: Claude ดูแลระบบเว็บและ SEO ส่วน GPT ช่วยออกแบบ เพิ่มฟีเจอร์ และรับช่วงต่อเมื่อโควตา Claude หมด
 
+## 2027-01-02 Claude: คลิปในหน้าต่างการ์ดเกม (ยังไม่เผยแพร่)
+
+- `dist/app.js` `gameClips`: เกมที่มีคลิปจะเล่นเอง ไม่มีเสียง ข้างรายการเหตุการณ์ (beach, repo) เพิ่มเกมใหม่โดยใส่ไฟล์ `dist/media/video/<game>-popup.mp4`
+- ต้องอัปไฟล์ `beachhead-popup.mp4` และ `repo-popup.mp4` ขึ้น `dist/media/video` ก่อน site.zip
+
 ## 2027-01-02 Claude: คลิป BeachHead ในหน้าเกม (เจ้าของเว็บอนุมัติให้เผยแพร่ 2027-01-02)
 
 - `tools/build-games.cjs`: เกมที่มี `clip` จะขึ้นวิดีโอใต้หัวเรื่อง (มีเสียง กดเล่นเอง) ไฟล์ `dist/media/video/beachhead-720.mp4`
