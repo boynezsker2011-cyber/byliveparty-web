@@ -1,6 +1,22 @@
 'use strict';
 
 const thaiGameEvents = {
+  beach: [
+    ['ทหารบุกหาด', 'เรือทหารและพลร่มบุกเข้าฐาน', 'บุก'],
+    ['รถถัง M48', 'รถถังขึ้นหาดมายิงฐาน', 'บุก'],
+    ['เครื่องบินทิ้งระเบิด B-52', 'ทิ้งระเบิดใส่ฐาน', 'บุก'],
+    ['หมอกหนา', 'บังสายตาคนยิง', 'แกล้ง'],
+    ['มิสไซล์จากคนดู', 'มีชื่อและรูปคนส่งติดไปด้วย', 'ช่วย'],
+    ['รถไฟหุ้มเกราะ', 'วิ่งมาช่วยยิงริมหาด', 'ช่วย']
+  ],
+  shield: [
+    ['ส่งทหารบุก', 'ทหารติดชื่อและรูปคนส่ง', 'บุก'],
+    ['จูเลียส ซีซาร์บุก', 'แม่ทัพดังลงสนามมาหาคุณ', 'บุก'],
+    ['สปาร์ตาคัสมาช่วย', 'คนดังมารบข้างคุณ', 'ช่วย'],
+    ['ย้ายไปกลางวงศัตรู', 'โดนย้ายไปอยู่กลางข้าศึก', 'แกล้ง'],
+    ['เติมเลือดเต็ม', 'ฟื้นเลือดให้ผู้เล่น', 'ช่วย'],
+    ['เลือกทีมจากแชต', 'พิมพ์คำเพื่อเข้าทีม แล้วส่งทหารให้ทีมตัวเอง', 'ทีม']
+  ],
   dbd: [
     ['สั่งย่อ', 'เพิ่มจำนวนครั้งที่ต้องกดย่อเข้าคิว', 'แกล้ง'],
     ['หมุนวงล้อ', 'สุ่มจำนวนย่อจากช่องที่ตั้งไว้', 'ลุ้น'],
@@ -76,6 +92,22 @@ const thaiGameEvents = {
   ]
 };
 const englishGameEvents = {
+  beach: [
+    ['Soldiers storm the beach', 'Boats and paratroopers head for your base.', 'Attack'],
+    ['M48 tank', 'A tank comes ashore and fires.', 'Attack'],
+    ['B-52 bomber', 'Bombs fall on your base.', 'Attack'],
+    ['Thick fog', 'Hides the beach from you.', 'Prank'],
+    ['Viewer missile', 'Carries the sender’s name and picture.', 'Help'],
+    ['Armored train', 'Rolls in to fight beside you.', 'Help']
+  ],
+  shield: [
+    ['Send soldiers', 'They wear the sender’s name and picture.', 'Attack'],
+    ['Julius Caesar attacks', 'A famous commander comes for you.', 'Attack'],
+    ['Spartacus joins you', 'A famous fighter at your side.', 'Help'],
+    ['Into the enemy', 'You are moved into the middle of them.', 'Prank'],
+    ['Full health', 'Restore your health.', 'Help'],
+    ['Team from chat', 'Type a word to join, then send your team soldiers.', 'Team']
+  ],
   dbd: [
     ['Add crouches', 'Add to the number of crouches you owe.', 'Prank'],
     ['Spin the wheel', 'Draw a number of crouches from your slices.', 'Luck'],

@@ -984,6 +984,484 @@ const games = [
         ]
       ]
     }
+  },
+  {
+    "slug": "beachhead",
+    "name": "BeachHead",
+    "img": "/media/beachhead-hero.jpg",
+    "w": 1102,
+    "h": 620,
+    "th": {
+      "title": "BeachHead ให้คนดู TikTok LIVE ส่งกองทัพบุกหาด | BYLiveParty",
+      "desc": "ต่อ TikTok LIVE กับเกม BeachHead ให้คนดูส่งของขวัญเรียกทหาร รถถัง เครื่องบิน B-52 หรือส่งมิสไซล์และกองหนุนมาช่วยยิง พร้อมวิธีติดตั้งม็อด",
+      "h1": "BeachHead: ให้คนดู TikTok LIVE ส่งกองทัพบุกฐานคุณ",
+      "lead": "BYLiveParty เชื่อมไลฟ์ TikTok กับ BeachHead บน Windows คุณประจำป้อมปืนป้องกันฐาน ส่วนคนดูส่งของขวัญเรียกศัตรูบุกหาด หรือส่งกองหนุนมาช่วยคุณยิง",
+      "imgAlt": "ภาพจากเกม BeachHead",
+      "what": [
+        [
+          "ส่งกองทัพบุก",
+          "ทหารราบ พลร่ม หัวหน้าทหาร รถถัง M48 รถเกราะ เรือยกพลขึ้นบก เฮลิคอปเตอร์ เครื่องบินรบ B-52 และกองทัพใหญ่"
+        ],
+        [
+          "แกล้งคนยิง",
+          "กระสุนหาย เหลือแค่ปืนพก หมอกหนา หรือกล่องหลอก"
+        ],
+        [
+          "ช่วยยิง",
+          "เติมกระสุน ซ่อมฐาน ปืนใหญ่ เครื่องบินทิ้งระเบิด เกราะ กระสุนไม่หมด ปืนกลหมุน แช่แข็งศัตรู หรือล้างหาด"
+        ],
+        [
+          "กองหนุนจากคนดู",
+          "ทหาร พลร่ม ทหารยิงจรวด รถถัง เฮลิคอปเตอร์ รถไฟหุ้มเกราะ และมิสไซล์ที่มีชื่อกับรูปคนส่งติดไปด้วย"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "ทหารโผล่จากน้ำ",
+          "คนดูใหม่เห็นผลทันที"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "รถถัง M48 บุก",
+          "กดดันช่วงกระสุนใกล้หมด"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "เครื่องบินทิ้งระเบิด B-52",
+          "ช่วงที่ทั้งห้องลุ้นพร้อมกัน"
+        ],
+        [
+          "ของขวัญสายช่วย",
+          "รถไฟหุ้มเกราะหรือมิสไซล์จากคนดู",
+          "คนดูที่อยากให้ฐานรอด"
+        ],
+        [
+          "ไลก์ครบยอดที่ตั้งไว้",
+          "เติมกระสุน",
+          "ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม"
+        ]
+      ],
+      "setup": [
+        "ดาวน์โหลดและติดตั้ง BYLiveParty เปิดโปรแกรมแล้วกดอัปเดตให้เป็นรุ่นล่าสุด",
+        "ปิดเกมก่อน เลือก BeachHead ในคลังเกม แล้วกดติดตั้งม็อด",
+        "จับคู่ของขวัญ ไลก์ การติดตาม หรือการเข้าห้องกับเหตุการณ์ และตั้งความยากให้พอดีมือ",
+        "เปิดเกม เข้าด่าน แล้วกดทดสอบทีละรายการ",
+        "เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น"
+      ],
+      "req": [
+        "Windows 64 บิต ที่เปิดเกมได้",
+        "BeachHead เวอร์ชัน Steam ที่ติดตั้งในเครื่อง",
+        "บัญชี BYLiveParty และสิทธิ์ใช้งานที่จัดการในโปรแกรม",
+        "บัญชี TikTok ที่เปิดไลฟ์ได้"
+      ],
+      "faq": [
+        [
+          "ของขวัญเยอะจนเล่นไม่ไหว ปรับได้ไหม?",
+          "ได้ครับ ในหน้าความยากตั้งจำนวนชีวิต ความแรงที่คุณโดน และเลือดของกองหนุนได้"
+        ],
+        [
+          "ระหว่างใช้ม็อด คะแนนขึ้นออนไลน์ไหม?",
+          "ม็อดปิดการส่งคะแนน สถิติ และความคืบหน้าขึ้นออนไลน์ ใช้สำหรับเล่นในไลฟ์"
+        ],
+        [
+          "ใช้ได้ทุกโหมดไหม?",
+          "บางเหตุการณ์เกี่ยวกับกระสุนใช้ในโหมด Survival ไม่ได้ เพราะโหมดนั้นกระสุนไม่หมดอยู่แล้ว แนะนำโหมด Arcade"
+        ],
+        [
+          "เปิดโปรแกรมแล้วไม่เจอเกมนี้?",
+          "เกมนี้อยู่ใน BYLiveParty 0.8.1 ขึ้นไป ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน"
+        ]
+      ]
+    },
+    "en": {
+      "title": "BeachHead TikTok LIVE Gifts: Send in the Army | BYLiveParty",
+      "desc": "Connect TikTok LIVE to BeachHead so viewers’ gifts send soldiers, tanks and B-52 bombers at your base, or missiles and backup to help you. Setup guide.",
+      "h1": "BeachHead: let TikTok LIVE viewers storm your base",
+      "lead": "BYLiveParty connects your TikTok LIVE to BeachHead on Windows. You man the gun that defends the base while viewers send gifts that land enemies on the beach, or send backup to shoot beside you.",
+      "imgAlt": "BeachHead screenshot",
+      "what": [
+        [
+          "Send the army",
+          "Infantry, paratroopers, a commander, M48 tanks, armored carriers, landing craft, helicopters, jets, B-52 bombers and a whole army."
+        ],
+        [
+          "Prank the gunner",
+          "Lose ammo, fall back to the pistol, thick fog or a fake crate."
+        ],
+        [
+          "Help the gunner",
+          "Ammo, base repair, artillery, bombers, a shield, endless ammo, a rotary gun, frozen enemies or a cleared beach."
+        ],
+        [
+          "Backup from viewers",
+          "Soldiers, paratroopers, a rocket soldier, a tank, a helicopter, an armored train, and missiles that carry the sender’s name and picture."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "Soldiers rise out of the water",
+          "New viewers see the result right away"
+        ],
+        [
+          "A mid-sized gift",
+          "An M48 tank attacks",
+          "Pressure when ammo runs low"
+        ],
+        [
+          "A big gift",
+          "A B-52 bombing run",
+          "A moment the whole room waits for"
+        ],
+        [
+          "A “helper” gift",
+          "An armored train or a viewer’s missile",
+          "Viewers who want the base to survive"
+        ],
+        [
+          "A like goal",
+          "Your ammo is refilled",
+          "Viewers who don’t send gifts"
+        ]
+      ],
+      "setup": [
+        "Download and install BYLiveParty, open it and update to the latest version.",
+        "Close the game. Choose BeachHead in the library and install the mod.",
+        "Pair gifts, like goals, follows or viewer joins with events, and set a difficulty that suits you.",
+        "Start the game, enter a level and test each event.",
+        "Start your TikTok LIVE, connect the room in BYLiveParty and play."
+      ],
+      "req": [
+        "A 64-bit Windows PC that runs the game",
+        "The Steam version of BeachHead, installed on that PC",
+        "A BYLiveParty account, with access managed inside the app",
+        "A TikTok account that can go LIVE"
+      ],
+      "faq": [
+        [
+          "Too many gifts to survive. Can I adjust it?",
+          "Yes. The difficulty page sets your number of lives, how much damage you take and the health of your backup."
+        ],
+        [
+          "Are my scores sent online while the mod is on?",
+          "No. The mod blocks online scores, statistics and progress. It is meant for playing on stream."
+        ],
+        [
+          "Does every mode work?",
+          "Some ammo events do nothing in Survival, which already has endless ammo. Arcade is the best fit."
+        ],
+        [
+          "I can’t find this game in the app",
+          "You need BYLiveParty 0.8.1 or later. The installer on this website is an earlier version, so open the app and update it first."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "shieldwall",
+    "name": "Shieldwall",
+    "img": "/media/shieldwall-hero.jpg",
+    "w": 1102,
+    "h": 620,
+    "th": {
+      "title": "Shieldwall ให้คนดู TikTok LIVE ส่งทหารเข้าสนามรบ | BYLiveParty",
+      "desc": "ต่อ TikTok LIVE กับเกม Shieldwall ให้คนดูส่งของขวัญเรียกทหารและแม่ทัพดัง มีชื่อกับรูปเหนือหัว เลือกทีมจากแชตได้ พร้อมวิธีติดตั้งม็อด",
+      "h1": "Shieldwall: ให้คนดู TikTok LIVE ส่งทหารเข้าสนามรบ",
+      "lead": "BYLiveParty เชื่อมไลฟ์ TikTok กับ Shieldwall บน Windows คนดูส่งของขวัญแล้วมีทหารที่ติดชื่อและรูปของเขาเดินลงสนาม จะมาช่วยคุณรบหรือยกพวกมาตีก็ได้",
+      "imgAlt": "ภาพจากเกม Shieldwall",
+      "what": [
+        [
+          "ส่งศัตรูบุก",
+          "ทหารโรมัน กอล กรีก อียิปต์ เปอร์เซีย ทหารตัวเก่ง หรือมาล้อมรอบตัว"
+        ],
+        [
+          "เรียกคนดัง",
+          "จูเลียส ซีซาร์ สปาร์ตาคัส ลีโอไนดัส อเล็กซานเดอร์ คลีโอพัตรา และคนอื่น ๆ เลือกให้บุกหรือมาช่วยก็ได้"
+        ],
+        [
+          "แกล้งผู้เล่น",
+          "ลดเลือด ทหารหยุดเดินหรือวิ่งบุกเอง ทองหาย หรือย้ายไปกลางวงศัตรู"
+        ],
+        [
+          "ช่วยผู้เล่น",
+          "ทหารมาช่วย คนถือธง เติมเลือด ได้ทอง อมตะ หรือล้มศัตรูใกล้ตัว"
+        ],
+        [
+          "ศึกแบ่งทีม",
+          "คนดูพิมพ์คำในแชตเพื่อเลือกทีมศัตรู แล้วส่งทหาร ทอง หรือทหารเฝ้าหัวหน้าให้ทีมตัวเอง"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "ทหารเข้าสนาม 1 คน",
+          "คนดูเห็นชื่อตัวเองเหนือหัวทหาร"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "ทหารตัวเก่งบุกมาหา",
+          "ป่วนกลางการปะทะ"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "จูเลียส ซีซาร์บุก",
+          "ช่วงที่ทั้งห้องลุ้นพร้อมกัน"
+        ],
+        [
+          "ของขวัญสายช่วย",
+          "สปาร์ตาคัสมาช่วย หรือเติมเลือดเต็ม",
+          "คนดูที่อยากให้คุณชนะ"
+        ],
+        [
+          "ไลก์ครบยอดที่ตั้งไว้",
+          "เติมเลือดทหารทุกคน",
+          "ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม"
+        ]
+      ],
+      "setup": [
+        "ดาวน์โหลดและติดตั้ง BYLiveParty เปิดโปรแกรมแล้วกดอัปเดตให้เป็นรุ่นล่าสุด",
+        "ปิดเกมก่อน เลือก Shieldwall ในคลังเกม แล้วกดติดตั้งม็อด",
+        "จับคู่ของขวัญกับเหตุการณ์ และตั้งคำที่คนดูพิมพ์เพื่อเลือกทีม",
+        "เปิดเกมโหมดเล่นคนเดียว เข้าสนามรบ แล้วกดทดสอบทีละรายการ",
+        "เปิด TikTok LIVE เชื่อมห้องไลฟ์ใน BYLiveParty แล้วเริ่มเล่น"
+      ],
+      "req": [
+        "Windows 64 บิต ที่เปิดเกมได้",
+        "Shieldwall เวอร์ชัน Steam ที่ติดตั้งในเครื่อง",
+        "บัญชี BYLiveParty และสิทธิ์ใช้งานที่จัดการในโปรแกรม",
+        "บัญชี TikTok ที่เปิดไลฟ์ได้"
+      ],
+      "faq": [
+        [
+          "ใช้ในห้องออนไลน์ได้ไหม?",
+          "ไม่ได้ครับ ม็อดนี้ทำมาสำหรับเล่นคนเดียวเท่านั้น อย่าใช้ในห้องออนไลน์"
+        ],
+        [
+          "ตายแล้วต้องรอจนจบศึกไหม?",
+          "ดูคนอื่นรบต่อได้ด้วยกล้องอิสระ (กด F) และถ้าคนดูส่งทหารมาให้ คุณจะกลับมายืนได้อีกครั้ง"
+        ],
+        [
+          "คนดูที่ไม่พิมพ์เลือกทีมจะอยู่ทีมไหน?",
+          "ระบบสุ่มทีมให้ครั้งแรก แล้วอยู่ทีมนั้นต่อ"
+        ],
+        [
+          "เปิดโปรแกรมแล้วไม่เจอเกมนี้?",
+          "เกมนี้อยู่ใน BYLiveParty 0.8.1 ขึ้นไป ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Shieldwall TikTok LIVE Gifts: Send Soldiers | BYLiveParty",
+      "desc": "Connect TikTok LIVE to Shieldwall so viewers’ gifts send soldiers and famous commanders wearing their name and picture, with team battles picked in chat.",
+      "h1": "Shieldwall: let TikTok LIVE viewers join the battle",
+      "lead": "BYLiveParty connects your TikTok LIVE to Shieldwall on Windows. A viewer sends a gift and a soldier wearing their name and picture walks onto the field, to fight for you or against you.",
+      "imgAlt": "Shieldwall screenshot",
+      "what": [
+        [
+          "Send enemies",
+          "Romans, Gauls, Greeks, Egyptians, Persians, elite soldiers, or enemies around you."
+        ],
+        [
+          "Call famous names",
+          "Julius Caesar, Spartacus, Leonidas, Alexander, Cleopatra and more, as enemies or allies."
+        ],
+        [
+          "Prank the player",
+          "Lose health, troops that stop or charge on their own, lost gold, or a jump into the middle of the enemy."
+        ],
+        [
+          "Help the player",
+          "Allies, a flag bearer, health, gold, invincibility or nearby enemies knocked down."
+        ],
+        [
+          "Team battle",
+          "Viewers type a word in chat to pick an enemy team, then send it soldiers, gold or bodyguards for its leader."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "One soldier joins",
+          "Viewers see their name above a soldier"
+        ],
+        [
+          "A mid-sized gift",
+          "An elite enemy comes for you",
+          "Trouble in the middle of a clash"
+        ],
+        [
+          "A big gift",
+          "Julius Caesar attacks",
+          "A moment the whole room waits for"
+        ],
+        [
+          "A “helper” gift",
+          "Spartacus joins you, or full health",
+          "Viewers who want you to win"
+        ],
+        [
+          "A like goal",
+          "All your soldiers are healed",
+          "Viewers who don’t send gifts"
+        ]
+      ],
+      "setup": [
+        "Download and install BYLiveParty, open it and update to the latest version.",
+        "Close the game. Choose Shieldwall in the library and install the mod.",
+        "Pair gifts with events and set the words viewers type to pick a team.",
+        "Start a single player battle and test each event.",
+        "Start your TikTok LIVE, connect the room in BYLiveParty and play."
+      ],
+      "req": [
+        "A 64-bit Windows PC that runs the game",
+        "The Steam version of Shieldwall, installed on that PC",
+        "A BYLiveParty account, with access managed inside the app",
+        "A TikTok account that can go LIVE"
+      ],
+      "faq": [
+        [
+          "Can I use it in online matches?",
+          "No. The mod is made for single player only."
+        ],
+        [
+          "If I die, do I wait until the battle ends?",
+          "You can watch with a free camera (press F), and if viewers send soldiers for you, you stand up again."
+        ],
+        [
+          "Which team is a viewer on if they type nothing?",
+          "They get a random team the first time and stay on it."
+        ],
+        [
+          "I can’t find this game in the app",
+          "You need BYLiveParty 0.8.1 or later. The installer on this website is an earlier version, so open the app and update it first."
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "fish-jaidee",
+    "mini": true,
+    "isNew": true,
+    "name": "สับปลาใจดี",
+    "nameEn": "Fish Chop Jai Dee",
+    "img": "/media/mini/fish-cover.jpg",
+    "w": 600,
+    "h": 900,
+    "th": {
+      "title": "สับปลาใจดี มินิเกมไลฟ์ TikTok คนดูส่งปลามาให้สับ | BYLiveParty",
+      "desc": "มินิเกมไลฟ์ TikTok สับปลาจอมหลบบนเขียง คนดูส่งของขวัญเรียกปลา กุ้ง ปู หมึกมา ยิ่งแพงยิ่งหลบเก่ง อยู่ในโปรแกรม BYLiveParty ไม่ต้องซื้อเกมเพิ่ม",
+      "h1": "สับปลาใจดี: คนดูส่งปลา เราก็ต้องสับ!",
+      "lead": "ถือมีดอยู่หน้าเขียง คนดู TikTok LIVE ส่งของขวัญหนึ่งชิ้น ปลามาหนึ่งตัว ของขวัญยิ่งแพง ปลายิ่งหลบเก่ง บางตัวบล็อกมีด พ่นหมึก หรือลุกมาเต้นเยาะเย้ย",
+      "imgAlt": "ภาพปกมินิเกมสับปลาใจดี",
+      "what": [
+        [
+          "ส่งสัตว์ลงเขียง",
+          "ปลาดุก ปลาหมึก ปลาปักเป้า กุ้ง ปู ปลาไหล และหมึกยักษ์"
+        ],
+        [
+          "ความเก่ง 5 ระดับ",
+          "ตั้งได้ว่าของขวัญชิ้นไหนส่งตัวอะไร กี่ดาว กี่ตัว"
+        ],
+        [
+          "ลูกเล่นของปลา",
+          "พ่นหมึกใส่จอ เด้งมีด หนีบมีด ขดตัวหลบ และโชว์ท่าเต้นเมื่อหลบได้หลายครั้ง"
+        ],
+        [
+          "ครัวของเรา",
+          "มีดให้เลือก 5 เล่ม สับซ้ำเป็นชิ้น ๆ แล้วโยนลงหม้อได้"
+        ]
+      ],
+      "gifts": [
+        [
+          "ของขวัญชิ้นเล็ก เช่น กุหลาบ",
+          "ปลา 1 ดาว 1 ตัว",
+          "คนดูใหม่ลองได้ทันที"
+        ],
+        [
+          "ของขวัญระดับกลาง",
+          "หมึกพ่นใส่จอ",
+          "ป่วนตอนปลาเต็มเขียง"
+        ],
+        [
+          "ของขวัญชิ้นใหญ่",
+          "หมึกยักษ์ 5 ดาว",
+          "ช่วงที่ทั้งห้องลุ้นพร้อมกัน"
+        ],
+        [
+          "ส่งรัวหลายชิ้น",
+          "ปลาล้นเขียง",
+          "ให้ทั้งห้องช่วยกันป่วน"
+        ]
+      ],
+      "faq": [
+        [
+          "บังคับเกมยังไง?",
+          "เลื่อนเมาส์เล็งมีด คลิกซ้ายสับ คลิกขวาโยนชิ้นปลาลงหม้อ กด K เปลี่ยนมีด และกด Esc เพื่อพักหรือตั้งค่า"
+        ],
+        [
+          "เปิดโปรแกรมแล้วไม่เจอเกมนี้?",
+          "เกมนี้อยู่ใน BYLiveParty 0.8.1 ขึ้นไป ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Fish Chop Jai Dee: TikTok LIVE Mini Game | BYLiveParty",
+      "desc": "A TikTok LIVE mini game: chop dodging fish on the board while viewers’ gifts send catfish, squid, crabs and an octopus. Bigger gifts dodge better.",
+      "h1": "Fish Chop Jai Dee: viewers send fish, you chop",
+      "lead": "You hold the cleaver at the chopping board. Each gift from TikTok LIVE brings one more creature, and the pricier the gift, the better it dodges. Some block the knife, squirt ink or get up and dance.",
+      "imgAlt": "Fish Chop Jai Dee mini game cover",
+      "what": [
+        [
+          "Send creatures",
+          "Catfish, squid, puffer fish, lobster, crab, eel and a big octopus."
+        ],
+        [
+          "Five skill levels",
+          "Choose which gift sends which creature, how many stars and how many of them."
+        ],
+        [
+          "Their tricks",
+          "Ink on the screen, a bouncing puffer, claws that grab the knife, curling away and a show dance after enough dodges."
+        ],
+        [
+          "Your kitchen",
+          "Five knives to choose from. Keep chopping into small pieces and toss them in the pot."
+        ]
+      ],
+      "gifts": [
+        [
+          "A small gift, such as a Rose",
+          "One 1-star fish",
+          "An easy first try for new viewers"
+        ],
+        [
+          "A mid-sized gift",
+          "A squid inks the screen",
+          "Trouble when the board is crowded"
+        ],
+        [
+          "A big gift",
+          "A 5-star octopus",
+          "A moment the whole room waits for"
+        ],
+        [
+          "Many gifts in a row",
+          "The board fills up with fish",
+          "The whole room piles on"
+        ]
+      ],
+      "faq": [
+        [
+          "How do I control it?",
+          "Move the mouse to aim, left click to chop, right click to toss pieces in the pot, K to change knives and Esc to pause or change settings."
+        ],
+        [
+          "I can’t find this game in the app",
+          "You need BYLiveParty 0.8.1 or later. The installer on this website is an earlier version, so open the app and update it first."
+        ]
+      ]
+    }
   }
 ];
 

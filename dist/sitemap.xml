@@ -342,4 +342,46 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://byliveparty.com/zh/guide/tiktok-gift-price/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/en/guide/tiktok-gift-price/"/>
   </url>
+  <url>
+    <loc>https://byliveparty.com/games/beachhead/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/beachhead/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/beachhead/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/beachhead/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/games/beachhead/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/beachhead/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/beachhead/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/beachhead/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/games/shieldwall/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/shieldwall/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/shieldwall/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/shieldwall/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/games/shieldwall/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/shieldwall/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/shieldwall/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/shieldwall/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/games/fish-jaidee/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/fish-jaidee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/fish-jaidee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/fish-jaidee/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/games/fish-jaidee/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/fish-jaidee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/fish-jaidee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/fish-jaidee/"/>
+  </url>
 </urlset>
