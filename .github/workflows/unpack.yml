@@ -1,5 +1,5 @@
 # For a computer without Git: upload site.zip (made by tools/sync.ps1) to the repository root.
-# It replaces dist/ and tools/, but only if nobody pushed after the copy was downloaded.
+# It replaces dist/ (except dist/media/video/, uploaded to its folder directly) and tools/, but only if nobody pushed after the copy was downloaded.
 name: Unpack site.zip
 on:
   workflow_dispatch:
@@ -27,7 +27,8 @@ jobs:
           echo "zip was made from $base, main was at $parent"
           test "$base" = "$parent" || { echo "::error::main has newer commits. Run tools/sync.ps1 get, redo the edit, upload again."; exit 1; }
       - run: |
-          rm -rf dist tools
+          find dist -type f ! -path 'dist/media/video/*' -delete
+          rm -rf tools
           unzip -q -o site.zip
           rm site.zip BASE
           node tools/check.cjs --online
