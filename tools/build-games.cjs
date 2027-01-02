@@ -1549,7 +1549,7 @@ function page(g, lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=4">
+<link rel="stylesheet" href="/game-page.css?v=5">
 ${soon ? '' : `<script type="application/ld+json">${json(app)}</script>
 `}<script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -1558,7 +1558,7 @@ ${soon ? '' : `<script type="application/ld+json">${json(app)}</script>
 </head>
 <body${en ? ' class="en-page"' : ''}>
 <a class="skip" href="#main">${u.skip}</a>
-<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${u.home}#games">${u.games}</a><a href="${en ? '/en' : ''}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="${soon ? u.home : '#download'}">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="${pth}" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="${pen}" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
+<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${en ? '/en' : ''}/games/">${u.games}</a><a href="${en ? '/en' : ''}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="${soon ? u.home : '#download'}">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="${pth}" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="${pen}" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
 <main id="main" class="shell game-page">
 <nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${name(g)}</span></nav>
 <header class="game-intro${g.mini ? ' game-intro-mini' : ''}"><div><div class="overline">${g.mini ? 'BYLIVEPARTY MINI GAME' : `TIKTOK LIVE × ${g.name.toUpperCase()}`}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="${soon ? u.home + '#mini-games' : '#download'}">${soon ? soon.back : u.dlTitle}</a></div>
@@ -1581,12 +1581,81 @@ ${soon ? '' : `<section id="download"><div class="download"><div><div class="ove
 <section class="faq"><h2>${u.faq}</h2>
 ${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
 </section>
-<section><h2>${u.more}</h2><ul>${others}<li><a href="${u.guide}">${u.guideLink}</a></li><li><a href="${en ? '/en' : ''}/guide/stream-pc-games-tiktok/">${en ? 'How to stream PC games on TikTok LIVE' : 'วิธีไลฟ์เกมในคอมลง TikTok'}</a></li><li><a href="${en ? '/en' : ''}/guide/tiktok-gift-price/">${en ? 'TikTok gift prices and coin calculator' : 'ราคาของขวัญ TikTok เป็นบาท'}</a></li><li><a href="${u.home}#games">${u.allGames}</a></li></ul></section>
+<section><h2>${u.more}</h2><ul>${others}<li><a href="${u.guide}">${u.guideLink}</a></li><li><a href="${en ? '/en' : ''}/guide/stream-pc-games-tiktok/">${en ? 'How to stream PC games on TikTok LIVE' : 'วิธีไลฟ์เกมในคอมลง TikTok'}</a></li><li><a href="${en ? '/en' : ''}/guide/tiktok-gift-price/">${en ? 'TikTok gift prices and coin calculator' : 'ราคาของขวัญ TikTok เป็นบาท'}</a></li><li><a href="${en ? '/en' : ''}/games/">${u.allGames}</a></li></ul></section>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="39" height="39" alt="" loading="lazy"><span class="brand-name">BY<span>LiveParty</span></span></a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${en ? '/en' : ''}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
 ${soon ? '' : '<script src="/install-help.js?v=1" defer></script>\n'}</body>
 </html>
 `;
+}
+
+// The /games/ page: every game in one place.
+function indexPage(lang) {
+  const en = lang === 'en', u = ui[lang], pre = en ? '/en' : '', self = `${pre}/games/`, url = SITE + self;
+  const title = en ? 'All games viewers can control with TikTok LIVE gifts | BYLiveParty' : 'เกมทั้งหมดที่คนดู TikTok LIVE สั่งได้ | BYLiveParty';
+  const desc = en ? 'Every PC game and built-in mini game supported by BYLiveParty. Pick a game to see what viewers can trigger with TikTok LIVE gifts and how to set it up.' : 'รวมเกมคอมและมินิเกมทั้งหมดที่ BYLiveParty รองรับ เลือกเกมเพื่อดูว่าคนดูส่งของขวัญ TikTok LIVE สั่งอะไรได้บ้าง และตั้งค่าอย่างไร';
+  const h1 = en ? 'All supported games' : 'เกมทั้งหมดที่คนดูสั่งได้';
+  const name = g => en && g.nameEn || g.name;
+  const card = g => {
+    const line = g[lang].h1.includes(': ') ? g[lang].h1.split(': ').slice(1).join(': ') : g[lang].h1;
+    return `<li><a href="${pre}/games/${g.slug}/"><img src="${g.img}" width="${g.w}" height="${g.h}" alt="" loading="lazy"><strong>${name(g)}</strong><span>${line[0].toUpperCase() + line.slice(1)}</span>${g.clip ? `<em>${en ? 'With video' : 'มีคลิป'}</em>` : ''}</a></li>`;
+  };
+  const group = (heading, note, list) => `<section><h2>${heading}</h2><p>${note}</p><ul class="game-cards">\n${list.map(card).join('\n')}\n</ul></section>`;
+  const list = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: games.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: name(g), url: `${SITE}${pre}/games/${g.slug}/` })) };
+  const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: u.homeName, item: SITE + u.home },
+    { '@type': 'ListItem', position: 2, name: h1, item: url }] };
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">${en ? '<script src="/lang.js?v=1"></script>' : ''}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="th" href="${SITE}/games/">
+<link rel="alternate" hreflang="en" href="${SITE}/en/games/">
+<link rel="alternate" hreflang="x-default" href="${SITE}/games/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="${u.locale}">
+<meta property="og:site_name" content="BYLiveParty">
+<meta property="og:title" content="${esc(h1)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}/media/share-${lang}.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/media/byliveparty-logo-96.webp">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/cinematic.css?v=39">
+<link rel="stylesheet" href="/game-page.css?v=5">
+<script type="application/ld+json">${json(list)}</script>
+<script type="application/ld+json">${json(crumbs)}</script>
+<link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/theme.css?v=4">
+</head>
+<body${en ? ' class="en-page"' : ''}>
+<a class="skip" href="#main">${u.skip}</a>
+<header class="site-header"><div class="shell nav"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="48" height="48" alt=""><span class="brand-name">BY<span>LiveParty</span></span></a><nav aria-label="${u.navLabel}"><a href="${self}" aria-current="page">${u.games}</a><a href="${pre}/gifts/">${en ? 'Gifts' : 'ของขวัญ'}</a><a class="nav-price" href="${pre}/pricing/">${en ? 'Pricing' : 'ราคา'}</a><a href="${u.guide}">${u.how}</a><a href="${u.home}#download">${u.download}</a></nav><div class="language-switch" aria-label="${u.langLabel}"><a href="/games/" lang="th" hreflang="th" aria-label="ภาษาไทย"${en ? '' : ' aria-current="page"'}>TH</a><span aria-hidden="true">/</span><a href="/en/games/" lang="en" hreflang="en" aria-label="English"${en ? ' aria-current="page"' : ''}>EN</a></div></div></header>
+<main id="main" class="shell game-page">
+<nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${h1}</span></nav>
+<h1>${h1}</h1>
+<p>${en ? 'Pick a game to see what viewers can trigger and how to set it up.' : 'เลือกเกมเพื่อดูว่าคนดูสั่งอะไรได้ และตั้งค่าอย่างไร'}</p>
+${group(en ? 'PC games' : 'เกมคอมที่รองรับ', en ? 'You need to own the game.' : 'ต้องมีตัวเกมเอง', games.filter(g => !g.mini))}
+${group(en ? 'Mini games' : 'มินิเกมในโปรแกรม', en ? 'Built into BYLiveParty, no extra game to buy.' : 'มากับ BYLiveParty ไม่ต้องซื้อเกมเพิ่ม', games.filter(g => g.mini))}
+<p class="caption">${en ? 'PC game images are from Steam.' : 'ภาพเกมคอมจากหน้าร้าน Steam'}</p>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="${u.home}"><img src="/media/byliveparty-logo-48.webp" srcset="/media/byliveparty-logo-96.webp 2x, /media/byliveparty-logo-144.webp 3x" width="39" height="39" alt="" loading="lazy"><span class="brand-name">BY<span>LiveParty</span></span></a><p>${u.footer}</p></div><div class="shell" style="padding-block:.5rem"><a style="color:inherit;text-decoration:underline" href="${pre}/pricing/">${en ? 'Pricing' : 'ราคา'}</a> · <a style="color:inherit;text-decoration:underline" href="${u.termsUrl}">${u.terms}</a> · <a style="color:inherit;text-decoration:underline" href="${u.privacyUrl}">${u.privacy}</a></div></footer>
+</body>
+</html>
+`;
+}
+
+for (const lang of ['th', 'en']) {
+  const dir = path.join(dist, lang === 'en' ? 'en' : '', 'games');
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), indexPage(lang));
+  console.log('built', path.relative(dist, dir));
 }
 
 for (const g of games) for (const lang of ['th', 'en']) {

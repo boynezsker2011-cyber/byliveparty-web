@@ -384,4 +384,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/fish-jaidee/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/fish-jaidee/"/>
   </url>
+  <url>
+    <loc>https://byliveparty.com/games/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/"/>
+  </url>
+  <url>
+    <loc>https://byliveparty.com/en/games/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="th" href="https://byliveparty.com/games/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://byliveparty.com/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://byliveparty.com/games/"/>
+  </url>
 </urlset>
