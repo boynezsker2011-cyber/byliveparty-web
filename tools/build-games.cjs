@@ -989,6 +989,7 @@ const games = [
     "slug": "beachhead",
     "name": "BeachHead",
     "img": "/media/beachhead-hero.jpg",
+    "clip": { "src": "/media/video/beachhead-720.mp4", "poster": "/media/mini/beachhead-poster.jpg" },
     "w": 1102,
     "h": 620,
     "th": {
@@ -1548,7 +1549,7 @@ function page(g, lang) {
 <link rel="icon" href="/media/byliveparty-logo-96.webp">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/cinematic.css?v=39">
-<link rel="stylesheet" href="/game-page.css?v=3">
+<link rel="stylesheet" href="/game-page.css?v=4">
 ${soon ? '' : `<script type="application/ld+json">${json(app)}</script>
 `}<script type="application/ld+json">${json(crumbs)}</script>
 <link rel="preload" href="/fonts/kanit-${en ? 'latin' : 'thai'}-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -1562,7 +1563,8 @@ ${soon ? '' : `<script type="application/ld+json">${json(app)}</script>
 <nav class="game-crumbs" aria-label="${u.crumbLabel}"><a href="${u.home}">${u.homeName}</a> <span aria-hidden="true">›</span> <span aria-current="page">${name(g)}</span></nav>
 <header class="game-intro${g.mini ? ' game-intro-mini' : ''}"><div><div class="overline">${g.mini ? 'BYLIVEPARTY MINI GAME' : `TIKTOK LIVE × ${g.name.toUpperCase()}`}</div><h1>${t.h1}</h1><p>${t.lead}</p><a class="btn solid" href="${soon ? u.home + '#mini-games' : '#download'}">${soon ? soon.back : u.dlTitle}</a></div>
 <figure><img src="${g.img}"${g.srcset ? ` srcset="${g.srcset}" sizes="(max-width: 800px) 100vw, 560px"` : ''} width="${g.w}" height="${g.h}" alt="${esc(t.imgAlt)}" fetchpriority="high"><figcaption class="caption">${u.caption}</figcaption></figure></header>
-<section><h2>${u.what}</h2><dl class="game-events">
+${g.clip ? `<section class="game-clip"><h2>${en ? 'Watch it in action' : 'ดูคลิปตัวอย่าง'}</h2>${en ? '<p>The voice and captions in this clip are in Thai.</p>' : ''}<video controls playsinline preload="none" poster="${g.clip.poster}" width="720" height="1280"><source src="${g.clip.src}" type="video/mp4"></video></section>
+` : ''}<section><h2>${u.what}</h2><dl class="game-events">
 ${t.what.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('\n')}
 </dl></section>
 <section><h2>${u.gifts}</h2><p>${u.giftsIntro}</p>

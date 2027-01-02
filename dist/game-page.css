@@ -41,3 +41,4 @@
 .game-intro-mini figure{justify-self:center;max-width:20rem}
 .game-intro-mini figcaption{text-align:center}
 @media(max-width:800px){.game-intro-mini figure{max-width:17rem;margin-inline:auto}}
+.game-clip{text-align:center}.game-clip video{display:block;width:min(100%,22rem);height:auto;aspect-ratio:9/16;margin:0 auto;border-radius:18px;border:2px solid #ff6bd5;box-shadow:0 0 28px #ff4fc866,0 24px 44px #000000b3;background:#000}
