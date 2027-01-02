@@ -503,7 +503,7 @@ const games = [
         ['ของขวัญสายช่วย', 'ทัพชาวนาวิ่งมาช่วย 8 คน', 'คนดูที่อยากให้คุณได้วิน'],
         ['ไลก์ครบยอดที่ตั้งไว้', 'วงล้อชาวนา', 'ให้คนที่ไม่ส่งของขวัญมีส่วนร่วม']
       ],
-      faq: [['เปิดโปรแกรมแล้วไม่เจอเกมนี้?', 'เกมนี้มาใน BYLiveParty 0.7.2 ตัวติดตั้งบนเว็บยังเป็นรุ่นก่อนหน้า ให้เปิดโปรแกรมแล้วกดอัปเดตก่อน เกมจะขึ้นในหมวดมินิเกม'], ['เล่นเองตลอดไหวไหม?', 'มีโหมดปลูกออโต้ (ปุ่ม F) และโหมดเล่นเองทั้งหมด (ปุ่ม B) ให้เกมปลูกไปตอนคุยกับคนดู']]
+      faq: [['เล่นเองตลอดไหวไหม?', 'มีโหมดปลูกออโต้ (ปุ่ม F) และโหมดเล่นเองทั้งหมด (ปุ่ม B) ให้เกมปลูกไปตอนคุยกับคนดู']]
     },
     en: {
       title: 'Tham Na Jai Dee: TikTok LIVE Rice Farming Mini Game | BYLiveParty',
@@ -524,7 +524,7 @@ const games = [
         ['A “helper” gift', 'A team of 8 farmers runs in', 'Viewers who want you to win'],
         ['A like goal', 'The farmer’s wheel spins', 'Viewers who don’t send gifts']
       ],
-      faq: [['I can’t find this game in the app', 'It arrived in BYLiveParty 0.7.2. The installer on this website is still the version before that, so open the app and update it first. The game then appears under mini games.'], ['Do I have to plant everything myself?', 'No. Press F for auto planting, or B to let the game play by itself while you talk to viewers.']]
+      faq: [['Do I have to plant everything myself?', 'No. Press F for auto planting, or B to let the game play by itself while you talk to viewers.']]
     }
   },
   {
